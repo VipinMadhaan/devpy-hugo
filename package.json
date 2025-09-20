@@ -1,0 +1,62 @@
+{
+  "name": "devpy-hugo",
+  "version": "1.0.0",
+  "description": "Modern portfolio and blog built with Hugo, Tailwind CSS, and Alpine.js",
+  "author": "Vipin Kumar Madhaan <Vipin.Madhaan@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "hugo server --disableFastRender --navigateToChanged --port 1313",
+    "build": "hugo --gc --minify",
+    "build:drafts": "hugo --buildDrafts --gc --minify",
+    "preview": "hugo server --environment production --disableFastRender",
+    "clean": "hugo --gc && rm -rf public resources",
+    "lint:css": "stylelint \"assets/css/**/*.css\"",
+    "lint:js": "eslint \"assets/js/**/*.js\"",
+    "format": "prettier --write \"assets/**/*.{js,css,scss}\"",
+    "install:hugo": "npm run install:hugo:linux",
+    "install:hugo:linux": "curl -L https://github.com/gohugoio/hugo/releases/download/v0.139.0/hugo_extended_0.139.0_linux-amd64.tar.gz | tar -xz hugo && sudo mv hugo /usr/local/bin/",
+    "install:hugo:mac": "brew install hugo",
+    "type-check": "echo 'Type checking not applicable for Hugo'",
+    "postinstall": "hugo mod tidy"
+  },
+  "devDependencies": {
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/forms": "^0.5.9",
+    "@tailwindcss/typography": "^0.5.15",
+    "autoprefixer": "^10.4.20",
+    "cssnano": "^7.0.6",
+    "eslint": "^9.12.0",
+    "postcss": "^8.4.47",
+    "postcss-cli": "^11.0.0",
+    "prettier": "^3.3.3",
+    "stylelint": "^16.10.0",
+    "stylelint-config-standard": "^36.0.1",
+    "tailwindcss": "^3.4.13"
+  },
+  "dependencies": {
+    "@tailwindcss/line-clamp": "^0.4.4",
+    "alpinejs": "^3.14.2"
+  },
+  "browserslist": [
+    "defaults",
+    "not IE 11"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VipinMadhaan/devpy.git"
+  },
+  "keywords": [
+    "hugo",
+    "portfolio",
+    "blog",
+    "tailwindcss",
+    "alpine.js",
+    "static-site",
+    "developer",
+    "fullstack"
+  ]
+}

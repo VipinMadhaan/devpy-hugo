@@ -1,0 +1,9 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{{ $css := resources.Get "css/main.css" | resources.PostCSS | resources.Minify | resources.Fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<link rel="icon" href="{{ "favicon.ico" | relURL }}" type="image/x-icon">
+{{ partial "head/seo.html" . }}
+{{ if .Params.custom_css }}
+    <link rel="stylesheet" href="{{ .Params.custom_css | relURL }}">
+{{ end }}

@@ -1,0 +1,22 @@
+vipin-kumar-madhaan:
+  "@context": "https://schema.org/author"
+  "@id": "https://vipinmadhaan.github.io/devpy"
+  "@type": "Person"
+  alternateName: "Vipin"
+  gender: "Male"
+  image: "https://vipinmadhaan.github.io/devpy/vipin.webp"
+  jobTitle: "Senior Software Engineer | Full-Stack Developer | DevOps Enthusiast"
+  name: "Vipin Kumar Madhaan"
+  nationality: "India"
+  bio: "Senior Software Engineer specializing in modern web technologies. Crafting scalable web applications and browser extensions for startups and founders."
+  avatar: "/vipin.webp"
+  sameAs:
+    - "https://x.com/VipinMadhaan"
+    - "https://github.com/VipinMadhaan"
+    - "https://linkedin.com/in/VipinMadhaan"
+  url: "https://vipinmadhaan.github.io/devpy"
+  social:
+    github: "https://github.com/VipinMadhaan"
+    linkedin: "https://www.linkedin.com/in/VipinMadhaan"
+    twitter: "https://x.com/VipinMadhaan"
+    email: "Vipin.Madhaan@gmail.com"

@@ -1,0 +1,14 @@
+<button
+  x-data="darkMode()"
+  x-init="init()"
+  @click="toggle()"
+  class="p-2 text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-all"
+  :aria-label="dark ? 'Switch to light mode' : 'Switch to dark mode'"
+>
+  <span x-show="!dark" class="w-5 h-5 block">
+    {{ partial "icons/moon.html" . }}
+  </span>
+  <span x-show="dark" class="w-5 h-5 block">
+    {{ partial "icons/sun.html" . }}
+  </span>
+</button>

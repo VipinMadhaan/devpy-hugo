@@ -1,0 +1,18 @@
+<title>{{ .Title }}</title>
+<meta name="description" content="{{ .Description }}">
+<meta name="keywords" content="{{ .Params.keywords }}">
+<meta name="author" content="{{ .Params.author }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ .Description }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ .Params.image }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ .Title }}">
+<meta name="twitter:description" content="{{ .Description }}">
+<meta name="twitter:image" content="{{ .Params.image }}">
+{{ if .Params.schema }}
+<script type="application/ld+json">
+{{ .Params.schema | jsonify | safeHTML }}
+</script>
+{{ end }}

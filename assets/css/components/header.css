@@ -1,0 +1,23 @@
+.header {
+    @apply bg-white shadow-md;
+}
+
+.header__container {
+    @apply flex justify-between items-center p-4;
+}
+
+.header__logo {
+    @apply text-2xl font-bold text-gray-800;
+}
+
+.header__nav {
+    @apply flex space-x-4;
+}
+
+.header__nav-link {
+    @apply text-gray-600 hover:text-gray-800 transition-colors;
+}
+
+.header__nav-link--active {
+    @apply text-blue-600 font-semibold;
+}

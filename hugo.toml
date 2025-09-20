@@ -1,0 +1,41 @@
+baseURL = "/"
+languageCode = "en-us"
+title = "Vipin Kumar Madhaan - Full Stack Engineer"
+# theme = "devpy-theme" # Using inline layouts instead
+
+# Production baseURL will be set via environment variable or build command
+# For production: hugo --baseURL "https://vipinmadhaan.github.io/devpy"
+
+[build]
+  writeStats = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = "github-dark"
+    lineNos = true
+
+[params]
+  version = "1.0.0"
+  description = "Senior Software Engineer specializing in modern web technologies"
+  author = "Vipin Kumar Madhaan"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[menus]
+  [[menus.main]]
+    name = "Blog"
+    url = "/blog/"
+    weight = 10
+  [[menus.main]]
+    name = "Projects" 
+    url = "/projects/"
+    weight = 20
+  [[menus.main]]
+    name = "About"
+    url = "/about/"
+    weight = 30

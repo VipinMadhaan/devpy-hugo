@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}" class="scroll-smooth">
+<head>
+  {{ partial "head/meta.html" . }}
+  {{ partial "head/styles.html" . }}
+  {{ partial "head/seo.html" . }}
+</head>
+<body class="bg-white dark:bg-neutral-900 text-gray-900 dark:text-white transition-colors duration-300" x-data="{ mobileMenuOpen: false }" x-on:keydown.escape="mobileMenuOpen = false">
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-primary-600 text-white px-4 py-2 rounded-md z-50">
+    Skip to main content
+  </a>
+  
+  <!-- Header -->
+  {{ partial "header.html" . }}
+  
+  <!-- Main Content -->
+  <main id="main-content" class="flex-1 min-h-screen">
+    {{ if eq .Page.Kind "home" }}
+      <div class="container mx-auto px-4 py-8">
+        {{ block "main" . }}{{ end }}
+      </div>
+    {{ else }}
+      <div class="container mx-auto px-4 py-8 pt-16 md:pt-20">
+        {{ block "main" . }}{{ end }}
+      </div>
+    {{ end }}
+  </main>
+  
+  <!-- Footer -->
+  {{ partial "footer.html" . }}
+  
+  <!-- Scripts -->
+  {{ partial "scripts.html" . }}
+</body>
+</html>

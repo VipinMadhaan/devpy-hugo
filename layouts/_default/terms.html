@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="{{ .Lang }}" class="h-full scroll-smooth">
+<head>
+    {{ partial "head.html" . }}
+    <title>{{ .Title }} | {{ .Site.Title }}</title>
+    <meta name="description" content="{{ .Description | default .Site.Params.description }}">
+    <meta name="robots" content="index, follow">
+</head>
+<body class="flex flex-col h-full bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+    {{ partial "header.html" . }}
+
+    <main class="flex-1">
+        <!-- Hero Section -->
+        <section class="py-16 lg:py-24 bg-gradient-to-br from-emerald-50 to-blue-100 dark:from-gray-900 dark:to-gray-800">
+            <div class="container mx-auto px-4">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white mb-6">
+                        {{ .Title }}
+                    </h1>
+                    <p class="text-xl text-gray-600 dark:text-gray-400 mb-8">
+                        Clear and fair terms for using this website and engaging professional services.
+                    </p>
+                    <div class="inline-flex items-center bg-white dark:bg-gray-800 rounded-full px-6 py-3 shadow-lg border border-gray-200 dark:border-gray-700">
+                        <svg class="w-5 h-5 text-emerald-600 dark:text-emerald-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-sm font-medium text-gray-700 dark:text-gray-300">
+                            Last updated: {{ .Date.Format "January 2, 2006" }}
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="py-12 lg:py-16">
+            <div class="container mx-auto px-4">
+                <div class="max-w-6xl mx-auto">
+                    <div class="flex flex-col lg:flex-row gap-12">
+                        <!-- Table of Contents Sidebar -->
+                        <aside class="lg:w-1/4">
+                            <div class="lg:sticky lg:top-8">
+                                <div class="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700 mb-8">
+                                    <h2 class="text-lg font-bold text-gray-900 dark:text-white mb-4">
+                                        Table of Contents
+                                    </h2>
+                                    <nav class="space-y-3">
+                                        <a href="#acceptance-of-terms" 
+                                           class="block text-sm text-gray-600 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-1">
+                                            Acceptance of Terms
+                                        </a>
+                                        <a href="#use-license" 
+                                           class="block text-sm text-gray-600 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-1">
+                                            Use License
+                                        </a>
+                                        <a href="#content-and-intellectual-property" 
+                                           class="block text-sm text-gray-600 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-1">
+                                            Content & IP Rights
+                                        </a>
+                                        <a href="#professional-services" 
+                                           class="block text-sm text-gray-600 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-1">
+                                            Professional Services
+                                        </a>
+                                        <a href="#disclaimer" 
+                                           class="block text-sm text-gray-600 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-1">
+                                            Disclaimer
+                                        </a>
+                                        <a href="#limitations" 
+                                           class="block text-sm text-gray-600 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-1">
+                                            Liability Limitations
+                                        </a>
+                                        <a href="#accuracy-of-materials" 
+                                           class="block text-sm text-gray-600 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-1">
+                                            Material Accuracy
+                                        </a>
+                                        <a href="#external-links" 
+                                           class="block text-sm text-gray-600 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-1">
+                                            External Links
+                                        </a>
+                                        <a href="#modifications" 
+                                           class="block text-sm text-gray-600 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-1">
+                                            Terms Modifications
+                                        </a>
+                                        <a href="#contact" 
+                                           class="block text-sm text-gray-600 dark:text-gray-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors py-1">
+                                            Contact Information
+                                        </a>
+                                    </nav>
+                                </div>
+
+                                <!-- Quick Summary Card -->
+                                <div class="bg-emerald-50 dark:bg-emerald-900/20 rounded-xl p-6 border border-emerald-200 dark:border-emerald-800">
+                                    <h3 class="text-lg font-semibold text-emerald-900 dark:text-emerald-100 mb-3">
+                                        Terms Summary
+                                    </h3>
+                                    <div class="space-y-3 text-sm">
+                                        <div class="flex items-center text-emerald-800 dark:text-emerald-200">
+                                            <svg class="w-4 h-4 text-green-600 dark:text-green-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                            Fair and transparent
+                                        </div>
+                                        <div class="flex items-center text-emerald-800 dark:text-emerald-200">
+                                            <svg class="w-4 h-4 text-green-600 dark:text-green-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                            Content protection
+                                        </div>
+                                        <div class="flex items-center text-emerald-800 dark:text-emerald-200">
+                                            <svg class="w-4 h-4 text-green-600 dark:text-green-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                            Educational use encouraged
+                                        </div>
+                                        <div class="flex items-center text-emerald-800 dark:text-emerald-200">
+                                            <svg class="w-4 h-4 text-green-600 dark:text-green-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                            Professional services covered
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </aside>
+
+                        <!-- Main Content -->
+                        <article class="lg:w-3/4">
+                            <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700 overflow-hidden">
+                                <div class="p-8 lg:p-12">
+                                    <div class="prose prose-lg dark:prose-dark max-w-none">
+                                        
+                                        <!-- Introduction -->
+                                        <div class="mb-12 p-6 bg-gradient-to-r from-emerald-50 to-blue-50 dark:from-emerald-900/20 dark:to-blue-900/20 rounded-lg border border-emerald-200 dark:border-emerald-800">
+                                            <div class="prose prose-lg dark:prose-dark max-w-none">
+                                                {{ .Content }}
+                                            </div>
+                                        </div>
+
+                                        <!-- Acceptance of Terms Section -->
+                                        <section id="acceptance-of-terms" class="mb-12">
+                                            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
+                                                <div class="w-8 h-8 bg-emerald-100 dark:bg-emerald-900 rounded-lg flex items-center justify-center mr-3">
+                                                    <svg class="w-4 h-4 text-emerald-600 dark:text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                                    </svg>
+                                                </div>
+                                                Acceptance of Terms
+                                            </h2>
+                                            
+                                            <div class="bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-lg p-6">
+                                                <div class="flex items-start">
+                                                    <svg class="w-6 h-6 text-emerald-600 dark:text-emerald-400 mr-3 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                                                        <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                                                    </svg>
+                                                    <div>
+                                                        <p class="text-emerald-800 dark:text-emerald-200 font-medium mb-2">
+                                                            By accessing and using this website, you automatically accept and agree to be bound by these terms and provisions.
+                                                        </p>
+                                                        <p class="text-emerald-700 dark:text-emerald-300 text-sm">
+                                                            If you do not agree with any part of these terms, please discontinue use of this website immediately.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </section>
+
+                                        <!-- Use License Section -->
+                                        <section id="use-license" class="mb-12">
+                                            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
+                                                <div class="w-8 h-8 bg-blue-100 dark:bg-blue-900 rounded-lg flex items-center justify-center mr-3">
+                                                    <svg class="w-4 h-4 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                                                    </svg>
+                                                </div>
+                                                Use License
+                                            </h2>
+                                            
+                                            <p class="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
+                                                Permission is granted to view and interact with the materials on this website for personal, non-commercial use. This is a license grant, not ownership transfer.
+                                            </p>
+
+                                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                                <div class="bg-green-50 dark:bg-green-900/20 rounded-lg p-6 border border-green-200 dark:border-green-800">
+                                                    <h3 class="font-semibold text-green-900 dark:text-green-100 mb-3 flex items-center">
+                                                        <svg class="w-5 h-5 text-green-600 dark:text-green-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                                        </svg>
+                                                        You May
+                                                    </h3>
+                                                    <ul class="space-y-2 text-sm text-green-800 dark:text-green-200">
+                                                        <li class="flex items-start">
+                                                            <span class="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                                            View content for personal use
+                                                        </li>
+                                                        <li class="flex items-start">
+                                                            <span class="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                                            Share links with proper attribution
+                                                        </li>
+                                                        <li class="flex items-start">
+                                                            <span class="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                                            Use code examples for learning
+                                                        </li>
+                                                        <li class="flex items-start">
+                                                            <span class="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                                            Contact for collaboration inquiries
+                                                        </li>
+                                                    </ul>
+                                                </div>
+
+                                                <div class="bg-red-50 dark:bg-red-900/20 rounded-lg p-6 border border-red-200 dark:border-red-800">
+                                                    <h3 class="font-semibold text-red-900 dark:text-red-100 mb-3 flex items-center">
+                                                        <svg class="w-5 h-5 text-red-600 dark:text-red-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                                            <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                                                        </svg>
+                                                        You May Not
+                                                    </h3>
+                                                    <ul class="space-y-2 text-sm text-red-800 dark:text-red-200">
+                                                        <li class="flex items-start">
+                                                            <span class="w-2 h-2 bg-red-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                                            Copy substantial content without permission
+                                                        </li>
+                                                        <li class="flex items-start">
+                                                            <span class="w-2 h-2 bg-red-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                                            Use materials for commercial purposes
+                                                        </li>
+                                                        <li class="flex items-start">
+                                                            <span class="w-2 h-2 bg-red-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                                            Reverse engineer website software
+                                                        </li>
+                                                        <li class="flex items-start">
+                                                            <span class="w-2 h-2 bg-red-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                                                            Remove copyright notices
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </section>
+
+                                        <!-- Content and Intellectual Property Section -->
+                                        <section id="content-and-intellectual-property" class="mb-12">
+                                            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
+                                                <div class="w-8 h-8 bg-purple-100 dark:bg-purple-900 rounded-lg flex items-center justify-center mr-3">
+                                                    <svg class="w-4 h-4 text-purple-600 dark:text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                                                    </svg>
+                                                </div>
+                                                Content & Intellectual Property
+                                            </h2>
+
+                                            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                                                <div class="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-6 border border-blue-200 dark:border-blue-800">
+                                                    <div class="text-center mb-4">
+                                                        <div class="w-12 h-12 bg-blue-600 text-white rounded-lg flex items-center justify-center mx-auto">
+                                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/>
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+                                                    <h3 class="font-semibold text-blue-900 dark:text-blue-100 mb-3 text-center">Blog Content</h3>
+                                                    <ul class="text-sm text-blue-800 dark:text-blue-200 space-y-2">
+                                                        <li>• Original works and articles</li>
+                                                        <li>• Properly attributed sources</li>
+                                                        <li>• Link sharing encouraged</li>
+                                                        <li>• Contact for republishing</li>
+                                                    </ul>
+                                                </div>
+
+                                                <div class="bg-green-50 dark:bg-green-900/20 rounded-lg p-6 border border-green-200 dark:border-green-800">
+                                                    <div class="text-center mb-4">
+                                                        <div class="w-12 h-12 bg-green-600 text-white rounded-lg flex items-center justify-center mx-auto">
+                                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+                                                    <h3 class="font-semibold text-green-900 dark:text-green-100 mb-3 text-center">Code Examples</h3>
+                                                    <ul class="text-sm text-green-800 dark:text-green-200 space-y-2">
+                                                        <li>• Educational purpose license</li>
+                                                        <li>• MIT License (unless noted)</li>
+                                                        <li>• Use at your own discretion</li>
+                                                        <li>• Attribution appreciated</li>
+                                                    </ul>
+                                                </div>
+
+                                                <div class="bg-purple-50 dark:bg-purple-900/20 rounded-lg p-6 border border-purple-200 dark:border-purple-800">
+                                                    <div class="text-center mb-4">
+                                                        <div class="w-12 h-12 bg-purple-600 text-white rounded-lg flex items-center justify-center mx-auto">
+                                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+                                                    <h3 class="font-semibold text-purple-900 dark:text-purple-100 mb-3 text-center">Portfolio Projects</h3>
+                                                    <ul class="text-sm text-purple-800 dark:text-purple-200 space-y-2">
+                                                        <li>• Professional work showcase</li>
+                                                        <li>• Some under client NDAs</li>
+                                                        <li>• Limited info available</li>
+                                                        <li>• Contact for licensing</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </section>
+
+                                        <!-- Professional Services Section -->
+                                        <section id="professional-services" class="mb-12">
+                                            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
+                                                <div class="w-8 h-8 bg-indigo-100 dark:bg-indigo-900 rounded-lg flex items-center justify-center mr-3">
+                                                    <svg class="w-4 h-4 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2-2v2m8 0V6a2 2 0 012 2v6a2 2 0 01-2 2H6a2 2 0 01-2-2V8a2 2 0 012-2V6z"/>
+                                                    </svg>
+                                                </div>
+                                                Professional Services
+                                            </h2>
+
+                                            <div class="bg-gradient-to-r from-indigo-50 to-purple-50 dark:from-indigo-900/20 dark:to-purple-900/20 rounded-lg p-6 border border-indigo-200 dark:border-indigo-800">
+                                                <div class="flex items-start">
+                                                    <svg class="w-8 h-8 text-indigo-600 dark:text-indigo-400 mr-4 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                                    </svg>
+                                                    <div>
+                                                        <h3 class="text-lg font-semibold text-indigo-900 dark:text-indigo-100 mb-3">
+                                                            Separate Contracts Apply
+                                                        </h3>
+                                                        <p class="text-indigo-800 dark:text-indigo-200 mb-4">
+                                                            If you engage my professional development, consulting, or technical services, separate contracts and terms will apply to those engagements.
+                                                        </p>
+                                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                                            <div class="bg-white dark:bg-gray-800 rounded-lg p-4">
+                                                                <h4 class="font-medium text-gray-900 dark:text-white mb-2">Website Terms</h4>
+                                                                <p class="text-sm text-gray-600 dark:text-gray-400">Cover general website usage and content</p>
+                                                            </div>
+                                                            <div class="bg-white dark:bg-gray-800 rounded-lg p-4">
+                                                                <h4 class="font-medium text-gray-900 dark:text-white mb-2">Service Contracts</h4>
+                                                                <p class="text-sm text-gray-600 dark:text-gray-400">Govern professional work arrangements</p>
+                                                            </div>
+                                                        </div>
+                                                        <div class="mt-4 p-4 bg-white dark:bg-gray-800 rounded-lg">
+                                                            <p class="text-sm text-gray-600 dark:text-gray-400">
+                                                                <strong>Note:</strong> These website terms do not constitute a service agreement. 
+                                                                Please contact me directly for consulting or development work discussions.
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </section>
+
+                                        <!-- Legal Disclaimers and Limitations -->
+                                        <section id="disclaimer" class="mb-12">
+                                            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
+                                                <div class="w-8 h-8 bg-yellow-100 dark:bg-yellow-900 rounded-lg flex items-center justify-center mr-3">
+                                                    <svg class="w-4 h-4 text-yellow-600 dark:text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                                                        <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                                                    </svg>
+                                                </div>
+                                                Disclaimer
+                                            </h2>
+                                            
+                                            <div class="bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg p-6">
+                                                <p class="text-yellow-800 dark:text-yellow-200 leading-relaxed">
+                                                    The materials on this website are provided on an <strong>"as is"</strong> basis. I make no warranties, 
+                                                    expressed or implied, and hereby disclaim all other warranties including, without limitation, 
+                                                    implied warranties or conditions of merchantability, fitness for a particular purpose, or 
+                                                    non-infringement of intellectual property rights.
+                                                </p>
+                                            </div>
+                                        </section>
+
+                                        <section id="limitations" class="mb-12">
+                                            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
+                                                <div class="w-8 h-8 bg-red-100 dark:bg-red-900 rounded-lg flex items-center justify-center mr-3">
+                                                    <svg class="w-4 h-4 text-red-600 dark:text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.996-.833-2.464 0L3.34 16.5c-.77.833.192 2.5 1.732 2.5z"/>
+                                                    </svg>
+                                                </div>
+                                                Liability Limitations
+                                            </h2>
+                                            
+                                            <div class="bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg p-6">
+                                                <p class="text-red-800 dark:text-red-200 leading-relaxed">
+                                                    Under no circumstances shall Vipin Kumar Madhaan be liable for any damages (including, 
+                                                    without limitation, damages for loss of data or profit, or due to business interruption) 
+                                                    arising out of the use or inability to use the materials on this website, even if 
+                                                    notified orally or in writing of the possibility of such damage.
+                                                </p>
+                                            </div>
+                                        </section>
+
+                                        <!-- Additional Sections -->
+                                        <section id="accuracy-of-materials" class="mb-12">
+                                            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
+                                                <div class="w-8 h-8 bg-orange-100 dark:bg-orange-900 rounded-lg flex items-center justify-center mr-3">
+                                                    <svg class="w-4 h-4 text-orange-600 dark:text-orange-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                                                    </svg>
+                                                </div>
+                                                Material Accuracy
+                                            </h2>
+                                            <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                                                The materials on this website could include technical, typographical, or photographic errors. 
+                                                I do not warrant that any materials are accurate, complete, or current. I reserve the right 
+                                                to make changes to the materials at any time without notice.
+                                            </p>
+                                        </section>
+
+                                        <section id="external-links" class="mb-12">
+                                            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
+                                                <div class="w-8 h-8 bg-teal-100 dark:bg-teal-900 rounded-lg flex items-center justify-center mr-3">
+                                                    <svg class="w-4 h-4 text-teal-600 dark:text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/>
+                                                    </svg>
+                                                </div>
+                                                External Links
+                                            </h2>
+                                            <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                                                I have not reviewed all sites linked from this website and am not responsible for their contents. 
+                                                The inclusion of any link does not imply endorsement. Use of any linked website is at your own risk.
+                                            </p>
+                                        </section>
+
+                                        <section id="modifications" class="mb-12">
+                                            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
+                                                <div class="w-8 h-8 bg-gray-100 dark:bg-gray-700 rounded-lg flex items-center justify-center mr-3">
+                                                    <svg class="w-4 h-4 text-gray-600 dark:text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                                                    </svg>
+                                                </div>
+                                                Terms Modifications
+                                            </h2>
+                                            <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                                                I may revise these terms of service at any time without notice. By using this website, you agree 
+                                                to be bound by the current version of these terms of service. Please check this page regularly 
+                                                for updates.
+                                            </p>
+                                        </section>
+
+                                        <section id="contact" class="mb-8">
+                                            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
+                                                <div class="w-8 h-8 bg-blue-100 dark:bg-blue-900 rounded-lg flex items-center justify-center mr-3">
+                                                    <svg class="w-4 h-4 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                                    </svg>
+                                                </div>
+                                                Contact Information
+                                            </h2>
+                                            <div class="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-6 border border-blue-200 dark:border-blue-800">
+                                                <p class="text-blue-800 dark:text-blue-200 mb-4">
+                                                    For questions regarding these terms of service, licensing inquiries, or professional service discussions, please contact me:
+                                                </p>
+                                                <div class="flex items-center">
+                                                    <svg class="w-5 h-5 text-blue-600 dark:text-blue-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                                    </svg>
+                                                    <a href="mailto:Vipin.Madhaan@gmail.com" 
+                                                       class="text-blue-600 dark:text-blue-400 hover:underline font-medium">
+                                                        Vipin.Madhaan@gmail.com
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </section>
+                                    </div>
+
+                                    <!-- Footer Note -->
+                                    <div class="mt-12 pt-8 border-t border-gray-200 dark:border-gray-700">
+                                        <div class="bg-gray-50 dark:bg-gray-700 rounded-lg p-6 text-center">
+                                            <p class="text-sm text-gray-600 dark:text-gray-400 italic">
+                                                These terms are designed to protect both users and content while encouraging learning and collaboration.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Back to Top Button -->
+        <button id="back-to-top" 
+                class="fixed bottom-8 right-8 bg-emerald-600 hover:bg-emerald-700 text-white p-3 rounded-full shadow-lg transition-all duration-300 opacity-0 invisible">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 11l5-5m0 0l5 5m-5-5v12"/>
+            </svg>
+        </button>
+    </main>
+
+    {{ partial "footer.html" . }}
+
+    <!-- JavaScript for enhanced functionality -->
+    <script>
+        // Back to top button functionality
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.add('opacity-0', 'invisible');
+                backToTopButton.classList.remove('opacity-100', 'visible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Active section highlighting in TOC
+        const sections = document.querySelectorAll('section[id]');
+        const tocLinks = document.querySelectorAll('aside nav a');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (window.pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            tocLinks.forEach(link => {
+                link.classList.remove('text-emerald-600', 'dark:text-emerald-400', 'font-semibold');
+                link.classList.add('text-gray-600', 'dark:text-gray-400');
+                
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-emerald-600', 'dark:text-emerald-400', 'font-semibold');
+                    link.classList.remove('text-gray-600', 'dark:text-gray-400');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

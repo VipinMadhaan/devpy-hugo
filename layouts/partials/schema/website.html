@@ -1,0 +1,35 @@
+{{- $schema := dict -}}
+{{- $schema = $schema | merge (dict "@context" "https://schema.org") -}}
+{{- $schema = $schema | merge (dict "@type" "WebSite") -}}
+{{- $schema = $schema | merge (dict "name" .Site.Title) -}}
+{{- $schema = $schema | merge (dict "url" .Site.BaseURL) -}}
+{{- $schema = $schema | merge (dict "description" .Site.Params.description) -}}
+{{- $schema = $schema | merge (dict "inLanguage" .Site.LanguageCode) -}}
+
+{{- if .Site.Params.social -}}
+  {{- $sameAs := slice -}}
+  {{- with .Site.Params.social.github -}}
+    {{- $sameAs = $sameAs | append . -}}
+  {{- end -}}
+  {{- with .Site.Params.social.linkedin -}}
+    {{- $sameAs = $sameAs | append . -}}
+  {{- end -}}
+  {{- with .Site.Params.social.twitter -}}
+    {{- $sameAs = $sameAs | append . -}}
+  {{- end -}}
+  {{- if gt (len $sameAs) 0 -}}
+    {{- $schema = $schema | merge (dict "sameAs" $sameAs) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $author := dict -}}
+{{- $author = $author | merge (dict "@type" "Person") -}}
+{{- $author = $author | merge (dict "name" (.Site.Params.author | default "Vipin Kumar Madhaan")) -}}
+{{- with .Site.Params.social.email -}}
+  {{- $author = $author | merge (dict "email" .) -}}
+{{- end -}}
+{{- $schema = $schema | merge (dict "author" $author) -}}
+
+<script type="application/ld+json">
+{{ $schema | jsonify | safeHTML }}
+</script>

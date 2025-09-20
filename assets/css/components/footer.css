@@ -1,0 +1,33 @@
+.footer {
+    background-color: #f8f9fa; /* Light background for the footer */
+    padding: 2rem 0; /* Vertical padding */
+    text-align: center; /* Centered text */
+}
+
+.footer a {
+    color: #007bff; /* Link color */
+    text-decoration: none; /* Remove underline */
+}
+
+.footer a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+
+.footer p {
+    margin: 0; /* Remove default margin */
+    color: #6c757d; /* Text color for paragraph */
+}
+
+.footer .social-icons {
+    margin-top: 1rem; /* Space above social icons */
+}
+
+.footer .social-icons a {
+    margin: 0 0.5rem; /* Space between social icons */
+    font-size: 1.5rem; /* Icon size */
+    color: #6c757d; /* Default icon color */
+}
+
+.footer .social-icons a:hover {
+    color: #007bff; /* Change icon color on hover */
+}

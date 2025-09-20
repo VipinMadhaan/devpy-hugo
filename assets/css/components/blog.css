@@ -1,0 +1,37 @@
+/* Blog component styles */
+
+.blog-post {
+    @apply mb-8 p-4 border rounded-lg shadow-md;
+}
+
+.blog-post h2 {
+    @apply text-2xl font-bold mb-2;
+}
+
+.blog-post p {
+    @apply text-gray-700 mb-4;
+}
+
+.blog-post .tags {
+    @apply flex flex-wrap mt-2;
+}
+
+.blog-post .tags .tag {
+    @apply bg-blue-500 text-white text-xs font-semibold mr-2 px-2.5 py-0.5 rounded;
+}
+
+.blog-post .date {
+    @apply text-gray-500 text-sm;
+}
+
+.blog-post img {
+    @apply w-full h-auto rounded-lg mb-4;
+}
+
+.blog-list {
+    @apply space-y-6;
+}
+
+.blog-list .blog-post {
+    @apply transition-transform duration-200 hover:scale-105;
+}

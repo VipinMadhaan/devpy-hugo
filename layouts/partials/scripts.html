@@ -1,0 +1,21 @@
+{{- $js := resources.Get "js/main.js" -}}
+{{- if hugo.IsProduction -}}
+  {{- $js = $js | js.Build (dict "minify" true) | fingerprint -}}
+{{- else -}}
+  {{- $js = $js | js.Build -}}
+{{- end -}}
+
+<!-- Alpine.js -->
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.2/dist/cdn.min.js"></script>
+
+<!-- Main JavaScript -->
+<script src="{{ $js.Permalink }}" {{ if hugo.IsProduction }}integrity="{{ $js.Data.Integrity }}"{{ end }}></script>
+
+<!-- Service Worker Registration -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function() {
+      navigator.serviceWorker.register('/sw.js');
+    });
+  }
+</script>

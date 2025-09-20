@@ -1,0 +1,41 @@
+categories:
+  - title: Frontend Frameworks
+    items:
+      - Vue 3 (Composition API)
+      - Nuxt 3
+      - React
+      - Tailwind CSS
+      - TypeScript
+  - title: Backend & Databases
+    items:
+      - Node.js
+      - Express.js
+      - PostgreSQL
+      - MongoDB
+      - Redis
+  - title: DevOps & Cloud
+    items:
+      - Docker
+      - AWS
+      - GitHub Actions
+      - Nginx
+      - Linux
+  - title: Tools & Development
+    items:
+      - Git
+      - VS Code
+      - ESLint
+      - Prettier
+      - Vite
+  - title: Mobile & Desktop
+    items:
+      - React Native
+      - Electron
+      - PWA
+      - Capacitor
+  - title: Testing & Quality
+    items:
+      - Jest
+      - Cypress
+      - Playwright
+      - SonarQube

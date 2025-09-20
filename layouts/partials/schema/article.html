@@ -1,0 +1,50 @@
+{{- $schema := dict -}}
+{{- $schema = $schema | merge (dict "@context" "https://schema.org") -}}
+{{- $schema = $schema | merge (dict "@type" "BlogPosting") -}}
+{{- $schema = $schema | merge (dict "headline" .Title) -}}
+{{- $schema = $schema | merge (dict "description" .Description) -}}
+{{- $schema = $schema | merge (dict "url" .Permalink) -}}
+{{- $schema = $schema | merge (dict "inLanguage" .Site.LanguageCode) -}}
+
+{{- if .Date -}}
+  {{- $schema = $schema | merge (dict "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")) -}}
+{{- end -}}
+
+{{- if .Params.dateUpdated -}}
+  {{- $schema = $schema | merge (dict "dateModified" .Params.dateUpdated) -}}
+{{- else if .Date -}}
+  {{- $schema = $schema | merge (dict "dateModified" (.Date.Format "2006-01-02T15:04:05Z07:00")) -}}
+{{- end -}}
+
+{{- $author := dict -}}
+{{- $author = $author | merge (dict "@type" "Person") -}}
+{{- $author = $author | merge (dict "name" (.Params.author | default "Vipin Kumar Madhaan")) -}}
+{{- with .Site.Params.social.email -}}
+  {{- $author = $author | merge (dict "email" .) -}}
+{{- end -}}
+{{- $schema = $schema | merge (dict "author" $author) -}}
+
+{{- $publisher := dict -}}
+{{- $publisher = $publisher | merge (dict "@type" "Organization") -}}
+{{- $publisher = $publisher | merge (dict "name" .Site.Title) -}}
+{{- $publisher = $publisher | merge (dict "url" .Site.BaseURL) -}}
+{{- $schema = $schema | merge (dict "publisher" $publisher) -}}
+
+{{- $mainEntity := dict -}}
+{{- $mainEntity = $mainEntity | merge (dict "@type" "WebPage") -}}
+{{- $mainEntity = $mainEntity | merge (dict "@id" .Permalink) -}}
+{{- $schema = $schema | merge (dict "mainEntityOfPage" $mainEntity) -}}
+
+{{- if .Params.image -}}
+  {{- $image := .Params.image | absURL -}}
+  {{- $schema = $schema | merge (dict "image" $image) -}}
+{{- end -}}
+
+{{- if .Params.tags -}}
+  {{- $keywords := delimit .Params.tags ", " -}}
+  {{- $schema = $schema | merge (dict "keywords" $keywords) -}}
+{{- end -}}
+
+<script type="application/ld+json">
+{{ $schema | jsonify | safeHTML }}
+</script>

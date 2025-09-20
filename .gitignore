@@ -1,0 +1,21 @@
+# Node dependencies
+node_modules
+/node_modules
+/resources
+/public
+.hugo_build.lock
+hugo_stats.json
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example

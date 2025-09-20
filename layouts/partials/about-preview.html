@@ -1,0 +1,75 @@
+{{ $profile := .Site.Data.profile }}
+{{ if $profile }}
+<div class="space-y-16">
+    <!-- Header -->
+    <div class="text-center space-y-6">
+        <h2 class="text-3xl lg:text-4xl font-bold">Building Digital Solutions That Drive Results</h2>
+        <p class="max-w-4xl mx-auto text-lg text-gray-600 dark:text-gray-300">
+            {{ $profile.description }}
+        </p>
+    </div>
+
+    <!-- Value Proposition Cards -->
+    <div class="grid gap-8 lg:grid-cols-3">
+        <!-- Technical Excellence -->
+        <div class="text-center h-full bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 p-6">
+            <div class="space-y-6">
+                <div class="space-y-4">
+                    <div class="w-16 h-16 flex items-center justify-center mx-auto">
+                        <svg class="w-12 h-12 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0L19.2 12l-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
+                        </svg>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Technical Excellence</h3>
+                        <p class="text-gray-600 dark:text-gray-300">
+                            {{ $profile.experience | default "10" }}+ years of deep technical
+                            expertise across full-stack development, DevOps, and modern
+                            architectures.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Proven Results -->
+        <div class="text-center h-full bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 p-6">
+            <div class="space-y-6">
+                <div class="space-y-4">
+                    <div class="w-16 h-16 flex items-center justify-center mx-auto">
+                        <svg class="w-12 h-12 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M16,6L18.29,8.29L13.41,13.17L9.41,9.17L2,16.59L3.41,18L9.41,12L13.41,16L19.71,9.71L22,12V6H16Z"/>
+                        </svg>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Proven Results</h3>
+                        <p class="text-gray-600 dark:text-gray-300">
+                            100+ successful projects delivered with 100% client satisfaction rate.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- True Partnership -->
+        <div class="text-center h-full bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 p-6">
+            <div class="space-y-6">
+                <div class="space-y-4">
+                    <div class="w-16 h-16 flex items-center justify-center mx-auto">
+                        <svg class="w-12 h-12 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12,2A3,3 0 0,1 15,5V11A3,3 0 0,1 12,14A3,3 0 0,1 9,11V5A3,3 0 0,1 12,2M19,11C19,14.53 16.39,17.44 13,17.93V21H11V17.93C7.61,17.44 5,14.53 5,11H7A5,5 0 0,0 12,16A5,5 0 0,0 17,11H19Z"/>
+                        </svg>
+                    </div>
+                    <div class="space-y-3">
+                        <h3 class="text-xl font-semibold text-gray-900 dark:text-white">True Partnership</h3>
+                        <p class="text-gray-600 dark:text-gray-300">
+                            I work closely with clients to understand their unique needs,
+                            ensuring solutions that truly fit their business.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{{ end }}
