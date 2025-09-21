@@ -1,0 +1,163 @@
+# Main Navigation Menu
+main:
+  - name: "Blog"
+    url: "/blog/"
+    weight: 10
+    identifier: "blog"
+    params:
+      icon: '<i class="fas fa-blog"></i>'
+      description: "Latest articles and tutorials"
+  
+  - name: "Projects" 
+    url: "/projects/"
+    weight: 20
+    identifier: "projects"
+    params:
+      icon: '<i class="fas fa-code"></i>'
+      description: "Portfolio and open-source work"
+  
+  - name: "About"
+    url: "/about/"
+    weight: 30
+    identifier: "about"
+    params:
+      icon: '<i class="fas fa-user"></i>'
+      description: "About me and my experience"
+  
+  - name: "Contact"
+    url: "/contact/"
+    weight: 40
+    identifier: "contact"
+    params:
+      icon: '<i class="fas fa-envelope"></i>'
+      description: "Get in touch"
+
+# Footer Navigation Menu
+footer:
+  - name: "Home"
+    url: "/"
+    weight: 10
+    identifier: "home"
+    params:
+      icon: '<i class="fas fa-home"></i>'
+  
+  - name: "About"
+    url: "/about/"
+    weight: 20
+    identifier: "about"
+    params:
+      icon: '<i class="fas fa-user"></i>'
+  
+  - name: "Blog"
+    url: "/blog/"
+    weight: 30
+    identifier: "blog"
+    params:
+      icon: '<i class="fas fa-blog"></i>'
+  
+  - name: "Projects"
+    url: "/projects/"
+    weight: 40
+    identifier: "projects"
+    params:
+      icon: '<i class="fas fa-code"></i>'
+  
+  - name: "Contact"
+    url: "/contact/"
+    weight: 50
+    identifier: "contact"
+    params:
+      icon: '<i class="fas fa-envelope"></i>'
+
+# Legal/Info Footer Menu
+legal:
+  - name: "Privacy Policy"
+    url: "/privacy/"
+    weight: 10
+    identifier: "privacy"
+    params:
+      icon: '<i class="fas fa-shield-alt"></i>'
+  
+  - name: "Terms of Service"
+    url: "/terms/"
+    weight: 20
+    identifier: "terms"
+    params:
+      icon: '<i class="fas fa-file-contract"></i>'
+  
+  - name: "Sitemap"
+    url: "/sitemap.xml"
+    weight: 30
+    identifier: "sitemap"
+    params:
+      icon: '<i class="fas fa-sitemap"></i>'
+  
+  - name: "RSS Feed"
+    url: "/index.xml"
+    weight: 40
+    identifier: "rss"
+    params:
+      icon: '<i class="fas fa-rss"></i>'
+
+# Social Media Menu (for header/footer social icons)
+social:
+  - name: "GitHub"
+    url: "https://github.com/VipinMadhaan"
+    weight: 10
+    identifier: "github"
+    params:
+      icon: '<i class="fab fa-github"></i>'
+      rel: "noopener noreferrer"
+      target: "_blank"
+  
+  - name: "LinkedIn"
+    url: "https://www.linkedin.com/in/VipinMadhaan"
+    weight: 20
+    identifier: "linkedin"
+    params:
+      icon: '<i class="fab fa-linkedin"></i>'
+      rel: "noopener noreferrer"
+      target: "_blank"
+  
+  - name: "Twitter"
+    url: "https://x.com/VipinMadhaan"
+    weight: 30
+    identifier: "twitter"
+    params:
+      icon: '<i class="fab fa-twitter"></i>'
+      rel: "noopener noreferrer"
+      target: "_blank"
+  
+  - name: "Email"
+    url: "mailto:Vipin.Madhaan@gmail.com"
+    weight: 40
+    identifier: "email"
+    params:
+      icon: '<i class="fas fa-envelope"></i>'
+
+# Breadcrumb Navigation (optional)
+# breadcrumb:
+#   - name: "Home"
+#     url: "/"
+#     weight: 1
+
+# Quick Actions Menu (for floating action buttons or quick access)
+quickActions:
+  - name: "Hire Me"
+    url: "/contact/"
+    weight: 10
+    identifier: "hire"
+    params:
+      icon: '<i class="fas fa-handshake"></i>'
+      class: "btn-primary"
+      description: "Available for new projects"
+  
+  - name: "Download Resume"
+    url: "/resume.pdf" # Update with actual resume path
+    weight: 20
+    identifier: "resume"
+    params:
+      icon: '<i class="fas fa-download"></i>'
+      class: "btn-secondary"
+      target: "_blank"
+      rel: "noopener noreferrer"

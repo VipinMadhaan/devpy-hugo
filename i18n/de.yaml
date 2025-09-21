@@ -1,0 +1,133 @@
+# German translations
+
+# Navigation
+- id: "home"
+  translation: "Startseite"
+- id: "about"
+  translation: "Über mich"
+- id: "projects"
+  translation: "Projekte"
+- id: "blog"
+  translation: "Blog"
+- id: "contact"
+  translation: "Kontakt"
+
+# Common UI elements
+- id: "readMore"
+  translation: "Weiterlesen"
+- id: "readingTime"
+  translation: "{{ .Count }} Min. Lesezeit"
+- id: "publishedOn"
+  translation: "Veröffentlicht am"
+- id: "updatedOn"
+  translation: "Aktualisiert am"
+- id: "author"
+  translation: "Autor"
+- id: "category"
+  translation: "Kategorie"
+- id: "tags"
+  translation: "Tags"
+
+# Pagination
+- id: "previous"
+  translation: "Vorherige"
+- id: "next"
+  translation: "Nächste"
+- id: "page"
+  translation: "Seite"
+- id: "of"
+  translation: "von"
+
+# Search
+- id: "search"
+  translation: "Suchen"
+- id: "searchPlaceholder"
+  translation: "Beiträge suchen..."
+- id: "noResults"
+  translation: "Keine Ergebnisse gefunden"
+- id: "searchResults"
+  translation: "Suchergebnisse"
+
+# Comments
+- id: "comments"
+  translation: "Kommentare"
+- id: "leaveComment"
+  translation: "Kommentar hinterlassen"
+- id: "noComments"
+  translation: "Noch keine Kommentare"
+
+# Contact form
+- id: "name"
+  translation: "Name"
+- id: "email"
+  translation: "E-Mail"
+- id: "subject"
+  translation: "Betreff"
+- id: "message"
+  translation: "Nachricht"
+- id: "send"
+  translation: "Senden"
+- id: "required"
+  translation: "Erforderlich"
+
+# Social sharing
+- id: "shareOn"
+  translation: "Teilen auf"
+- id: "copyLink"
+  translation: "Link kopieren"
+- id: "linkCopied"
+  translation: "Link kopiert!"
+
+# Footer
+- id: "allRightsReserved"
+  translation: "Alle Rechte vorbehalten"
+- id: "builtWith"
+  translation: "Erstellt mit"
+- id: "poweredBy"
+  translation: "Unterstützt von"
+
+# Error pages
+- id: "pageNotFound"
+  translation: "Seite nicht gefunden"
+- id: "pageNotFoundDescription"
+  translation: "Die gesuchte Seite existiert nicht."
+- id: "backToHome"
+  translation: "Zurück zur Startseite"
+
+# Newsletter
+- id: "subscribe"
+  translation: "Abonnieren"
+- id: "subscribeDescription"
+  translation: "Erhalten Sie die neuesten Beiträge direkt in Ihr Postfach"
+- id: "subscribeButton"
+  translation: "Abonnieren"
+- id: "subscribeSuccess"
+  translation: "Erfolgreich abonniert!"
+
+# Portfolio/Projects
+- id: "liveDemo"
+  translation: "Live Demo"
+- id: "sourceCode"
+  translation: "Quellcode"
+- id: "technologies"
+  translation: "Technologien"
+- id: "features"
+  translation: "Funktionen"
+- id: "allProjects"
+  translation: "Alle Projekte"
+
+# Services
+- id: "services"
+  translation: "Dienstleistungen"
+- id: "getInTouch"
+  translation: "Kontakt aufnehmen"
+- id: "learnMore"
+  translation: "Mehr erfahren"
+
+# Theme
+- id: "toggleTheme"
+  translation: "Theme wechseln"
+- id: "lightMode"
+  translation: "Heller Modus"
+- id: "darkMode"
+  translation: "Dunkler Modus"

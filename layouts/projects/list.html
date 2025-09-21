@@ -10,7 +10,7 @@
         activeCategory: 'All',
         searchTerm: '',
         statusFilter: 'all',
-        projects: {{ .Site.Data.projects.projects | jsonify }}
+        projects: {{ .Site.Params.projects.items | jsonify }}
       }">
     {{ partial "header.html" . }}
 
@@ -25,7 +25,7 @@
             </p>
             
             <!-- Project Stats -->
-            {{ $projects := .Site.Data.projects.projects }}
+            {{ $projects := .Site.Params.projects.items }}
             {{ $totalProjects := len $projects }}
             {{ $activeProjects := 0 }}
             {{ $featuredProjects := 0 }}
@@ -77,7 +77,7 @@
                             Category
                         </label>
                         <div class="flex flex-wrap gap-2">
-                            {{ range .Site.Data.projects.categories }}
+                            {{ range .Site.Params.projects.categories }}
                             <button type="button"
                                     x-on:click="activeCategory = '{{ .name }}'"
                                     x-bind:class="activeCategory === '{{ .name }}' ? 

@@ -9,9 +9,9 @@
     {{ partial "header.html" . }}
 
     <main class="flex-1">
-        {{ $profile := .Site.Data.profile }}
-        {{ $journey := index .Site.Data "professional-journey" }}
-        {{ $testimonials := .Site.Data.testimonials }}
+        {{ $profile := .Site.Author }}
+        {{ $journey := .Site.Params.professionalJourney }}
+        {{ $testimonials := .Site.Params.testimonials }}
         {{ $featuredTestimonials := where $testimonials "featured" true }}
 
         <!-- Hero Section -->

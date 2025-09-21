@@ -1,0 +1,90 @@
+# Markup Processing Configuration
+
+# Goldmark (Markdown processor)
+goldmark:
+  # Renderer settings
+  renderer:
+    unsafe: true # Allow HTML in markdown
+    xhtml: false # Use HTML5 instead of XHTML
+    hardWraps: false # Convert line breaks to <br>
+  
+  # Parser settings  
+  parser:
+    autoHeadingIDs: true # Auto-generate heading IDs
+    autoHeadingIDType: "github" # ID generation style: github, github-ascii, blackfriday
+    wrapStandAloneImageWithinParagraph: false # Wrap standalone images in <p>
+    attribute:
+      block: true # Enable block attributes
+      title: true # Enable title attributes
+
+  # Extensions
+  extensions:
+    definitionList: true # Enable definition lists
+    footnote: true # Enable footnotes
+    linkify: true # Auto-link URLs
+    strikethrough: true # Enable strikethrough text
+    table: true # Enable tables
+    taskList: true # Enable task lists
+    typographer: true # Enable smart quotes and other typography
+
+# Code Highlighting (Chroma)
+highlight:
+  # Basic settings
+  style: "github-dark" # Syntax highlighting theme
+  lineNos: true # Show line numbers
+  lineNumbersInTable: true # Line numbers in table format
+  tabWidth: 4 # Tab width
+  
+  # Advanced settings
+  # hl_Lines: "" # Highlight specific lines
+  # hl_inline: false # Inline code highlighting
+  anchorLineNos: false # Make line numbers anchors
+  codeFences: true # Enable code fences
+  guessSyntax: true # Guess language if not specified
+  noClasses: false # Use CSS classes instead of inline styles
+
+# Table of Contents
+tableOfContents:
+  startLevel: 2 # Start TOC from H2
+  endLevel: 4 # End TOC at H4
+  ordered: false # Use ordered list for TOC
+
+# Blackfriday (legacy, if still using)
+blackFriday:
+  hrefTargetBlank: true # Open links in new tab
+  noreferrerLinks: true # Add noreferrer to external links
+  nofollowLinks: false # Add nofollow to external links
+  angledQuotes: false # Use angled quotes
+  latexDashes: true # LaTeX-style dashes
+  smartypants: true # Smart punctuation
+  smartypantsQuotesNBSP: false # Non-breaking spaces in quotes
+  extensionsMask: [] # Extensions mask
+  extensions: [] # Extensions
+
+# Asciidoc (if using AsciiDoc)
+# asciidocExt:
+#   backend: html5
+#   docType: article
+#   extensions: []
+#   attributes: {}
+#   noHeaderOrFooter: true
+#   safeMode: unsafe
+#   sectionNumbers: false
+#   verbose: false
+#   trace: false
+#   failureLevel: fatal
+
+# Pandoc (if using Pandoc)
+# pandoc:
+#   default: html5
+#   extensions:
+#     - smart
+#     - old_dashes
+
+# RestructuredText (if using RST)
+# rst:
+#   pygmentsCodeFences: true
+#   pygmentsCodeFencesGuessSyntax: true
+#   pygmentsOptions: "linenos=table"
+#   pygmentsStyle: "github"
+#   pygmentsUseClasses: true

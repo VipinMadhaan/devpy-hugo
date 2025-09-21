@@ -1,0 +1,45 @@
+# Production-specific parameters
+
+# Analytics and tracking (enabled in production)
+analytics:
+  googleAnalytics: "G-XXXXXXXXXX" # Replace with your GA4 ID
+  googleTagManager: ""
+  
+# Performance monitoring
+monitoring:
+  sentry: 
+    enabled: false
+    dsn: ""
+  
+# SEO and social
+seo:
+  enableJsonLd: true
+  enableOpenGraph: true
+  enableTwitterCards: true
+  
+# CDN and performance
+cdn:
+  enabled: true
+  imageOptimization: true
+  
+# Production features
+features:
+  comments: true
+  newsletter: true
+  search: true
+  darkMode: true
+  
+# Security settings
+security:
+  enableCSP: true
+  enableSRI: true
+  
+# Third-party services
+services:
+  contactForm:
+    enabled: true
+    provider: "netlify" # or "formspree", "getform"
+  
+# Environment-specific branding
+branding:
+  showEnvironmentBadge: false

@@ -1,0 +1,35 @@
+# Development-specific parameters
+
+# No analytics in development
+analytics:
+  googleAnalytics: ""
+  
+# All features enabled for testing
+features:
+  comments: true
+  newsletter: true
+  search: true
+  darkMode: true
+  debugMode: true
+  
+# Security disabled for development
+security:
+  enableCSP: false
+  enableSRI: false
+  
+# Development branding
+branding:
+  showEnvironmentBadge: true
+  environmentName: "DEV"
+  environmentColor: "green"
+  
+# Development services
+services:
+  contactForm:
+    enabled: false # Disable form submissions in dev
+    
+# Development debugging
+debug:
+  enabled: true
+  showTemplateMetrics: true
+  showBuildTime: true

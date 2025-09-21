@@ -1,0 +1,93 @@
+baseURL: "/"
+languageCode: en-us
+title: "Vipin Kumar Madhaan - Full Stack Engineer"
+# theme: "devpy-theme" # Using inline layouts instead
+
+# Production baseURL will be set via environment variable or build command
+# For production: hugo --baseURL "https://vipinmadhaan.github.io/devpy"
+
+# Content and language settings
+defaultContentLanguage: "en"
+# hasCJKLanguage: false # Enable if content contains Chinese/Japanese/Korean
+# defaultContentLanguageInSubdir: false
+# disableLanguages: []
+
+# Pagination
+paginate: 8
+# paginatePath: page
+
+# Site features
+enableRobotsTXT: true
+enableEmoji: true
+enableGitInfo: true
+
+# Build settings
+build:
+  writeStats: true
+  
+# Content processing
+removePathAccents: true
+disableAliases: false
+disableHugoGeneratorInject: false
+
+# URL management
+permalinks:
+  blog: "/:title/"
+  projects: "/projects/:title/"
+
+# Taxonomies (categories, tags, etc.)
+taxonomies:
+  category: categories
+  tag: tags
+  author: authors
+  series: series
+
+# Security settings
+security:
+  enableInlineShortcodes: false
+  funcs:
+    getenv: ["^HUGO_", "^CI$", "PWD"]
+
+# Module configuration (for themes/dependencies)
+# module:
+#   proxy: https://proxy.golang.org,direct
+#   noProxy: none
+#   noVendor: ""
+#   vendorClosest: false
+#   workspace: off
+
+# Output formats (RSS, JSON, etc.)
+outputs:
+  home: ["HTML", "RSS", "JSON"]
+  page: ["HTML"]
+  section: ["HTML", "RSS"]
+
+# Related content settings  
+related:
+  includeNewer: true
+  indices:
+    - name: keywords
+      weight: 100
+    - name: tags
+      weight: 80
+    - name: categories
+      weight: 60
+    - name: date
+      weight: 10
+
+# Image processing
+imaging:
+  resampleFilter: CatmullRom
+  quality: 85
+  anchor: Smart
+
+# Services (external integrations)
+# services:
+#   disqus:
+#     shortname: ""
+#   googleAnalytics:
+#     ID: ""
+#   instagram:
+#     disableIGTV: false
+#   twitter:
+#     disableInlineCSS: false

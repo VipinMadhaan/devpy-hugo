@@ -1,0 +1,28 @@
+# Staging Configuration
+# For testing production-like builds before deployment
+
+# Staging domain
+baseURL: "https://staging.your-domain.com"
+
+# Staging environment settings
+params:
+  environment: "staging"
+  
+# Lighter minification for debugging
+minify:
+  minifyOutput: true
+  tdewolff:
+    html:
+      keepComments: true
+      keepWhitespace: true
+
+# Staging cache settings (shorter than production)
+caches:
+  getjson:
+    maxAge: "10m"
+  getcsv:
+    maxAge: "10m"
+  images:
+    maxAge: "30m"
+  assets:
+    maxAge: "30m"

@@ -1,0 +1,29 @@
+# Staging-specific parameters
+
+# Test analytics (use staging GA property)
+analytics:
+  googleAnalytics: "G-STAGING-ID"
+  
+# Staging features (enable most for testing)
+features:
+  comments: true
+  newsletter: true
+  search: true
+  darkMode: true
+  
+# Security (enabled for testing)
+security:
+  enableCSP: true
+  enableSRI: false # Disabled for easier debugging
+  
+# Staging-specific branding
+branding:
+  showEnvironmentBadge: true
+  environmentName: "STAGING"
+  environmentColor: "yellow"
+  
+# Test services
+services:
+  contactForm:
+    enabled: true
+    provider: "test"

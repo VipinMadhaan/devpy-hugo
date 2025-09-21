@@ -1,0 +1,1624 @@
+# ================================
+# CORE SITE CONFIGURATION
+# ================================
+
+# Site Information
+version: "1.0.0"
+description: "Senior Software Engineer specializing in modern web technologies, building scalable web applications and developer tools"
+keywords: ["Full Stack Developer", "Software Engineer", "Vue.js", "Node.js", "TypeScript", "DevOps", "Web Development"]
+
+# Environment settings (overridden by environment configs)
+environment: "development"
+
+# ================================
+# FEATURE TOGGLES
+# ================================
+
+features:
+  # ================================
+  # CONTENT SECTION TOGGLES
+  # ================================
+  
+  # Main content sections
+  sections:
+    blog: true
+    projects: true
+    services: true
+    testimonials: true
+    about: true
+    contact: true
+    portfolio: true
+    caseStudies: false
+    
+  # Blog features
+  blog:
+    enabled: true
+    showExcerpts: true
+    showReadingTime: true
+    showAuthor: true
+    showDate: true
+    showTags: true
+    showCategories: true
+    relatedPosts: true
+    comments: false
+    
+  # Project features
+  projects:
+    enabled: true
+    showFilters: true
+    showCategories: true
+    showTechnologies: true
+    showLiveDemo: true
+    showSourceCode: true
+    
+  # ================================
+  # SOCIAL MEDIA TOGGLES
+  # ================================
+  
+  socialMedia:
+    enabled: true
+    showInHeader: true
+    showInFooter: true
+    showShareButtons: true
+    platforms:
+      github: true
+      linkedin: true
+      twitter: true
+      email: true
+      rss: true
+      youtube: false
+      instagram: false
+      facebook: false
+      
+  # ================================
+  # ANALYTICS & TRACKING TOGGLES
+  # ================================
+  
+  analytics:
+    enabled: false
+    googleAnalytics: false
+    googleTagManager: false
+    plausible: false
+    umami: false
+    cookieConsent: false
+    
+  # ================================
+  # SEO SETTINGS TOGGLES
+  # ================================
+  
+  seo:
+    enabled: true
+    openGraph: true
+    twitterCards: true
+    jsonLd: true
+    sitemap: true
+    robotsTxt: true
+    canonicalUrls: true
+    metaDescriptions: true
+    
+  # ================================
+  # INTERACTIVE FEATURES
+  # ================================
+  
+  interactive:
+    comments: false
+    newsletter: false
+    contactForm: true
+    search: true
+    darkMode: true
+    backToTop: true
+    progressBar: true
+    
+  # ================================
+  # PERFORMANCE FEATURES
+  # ================================
+  
+  performance:
+    imageOptimization: true
+    lazyLoading: true
+    minification: false
+    caching: true
+    compression: true
+    
+  # ================================
+  # DEVELOPMENT FEATURES
+  # ================================
+  
+  development:
+    debugMode: false
+    showBuildInfo: false
+    templateMetrics: false
+    liveReload: true
+
+# ================================
+# THEME & BRANDING CONFIGURATION
+# ================================
+
+# Brand Identity
+brand:
+  name: "Vipin Kumar Madhaan"
+  tagline: "Full-Stack Developer & DevOps Enthusiast"
+  description: "Building scalable web applications and developer tools"
+  logo:
+    light: "/img/brand/logo-light.svg"
+    dark: "/img/brand/logo-dark.svg"
+    favicon: "/favicon.png"
+    appleTouchIcon: "/apple-touch-icon.png"
+    width: "180"
+    height: "40"
+  
+# Color Palette
+colors:
+  # Primary brand colors
+  primary:
+    50: "#eff6ff"
+    100: "#dbeafe" 
+    200: "#bfdbfe"
+    300: "#93c5fd"
+    400: "#60a5fa"
+    500: "#3b82f6"  # Main primary
+    600: "#2563eb"
+    700: "#1d4ed8"
+    800: "#1e40af"
+    900: "#1e3a8a"
+    
+  # Secondary colors
+  secondary:
+    50: "#f8fafc"
+    100: "#f1f5f9"
+    200: "#e2e8f0"
+    300: "#cbd5e1"
+    400: "#94a3b8"
+    500: "#64748b"  # Main secondary
+    600: "#475569"
+    700: "#334155"
+    800: "#1e293b"
+    900: "#0f172a"
+    
+  # Accent colors
+  accent:
+    success: "#10b981"
+    warning: "#f59e0b"
+    error: "#ef4444"
+    info: "#06b6d4"
+    
+  # Background colors
+  background:
+    light: "#ffffff"
+    lightSecondary: "#f8fafc"
+    dark: "#0f172a"
+    darkSecondary: "#1e293b"
+    
+# Typography Configuration  
+typography:
+  # Font families
+  fonts:
+    sans: ["Inter", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "sans-serif"]
+    serif: ["Georgia", "Cambria", "Times New Roman", "Times", "serif"]
+    mono: ["JetBrains Mono", "SF Mono", "Monaco", "Inconsolata", "Roboto Mono", "monospace"]
+    
+  # Font weights
+  weights:
+    light: 300
+    regular: 400
+    medium: 500
+    semibold: 600
+    bold: 700
+    extrabold: 800
+    
+  # Font sizes (Tailwind scale)
+  sizes:
+    xs: "0.75rem"      # 12px
+    sm: "0.875rem"     # 14px
+    base: "1rem"       # 16px
+    lg: "1.125rem"     # 18px
+    xl: "1.25rem"      # 20px
+    "2xl": "1.5rem"    # 24px
+    "3xl": "1.875rem"  # 30px
+    "4xl": "2.25rem"   # 36px
+    "5xl": "3rem"      # 48px
+    "6xl": "3.75rem"   # 60px
+    
+  # Line heights
+  lineHeights:
+    tight: 1.25
+    snug: 1.375
+    normal: 1.5
+    relaxed: 1.625
+    loose: 2
+    
+# Layout Configuration
+layout:
+  # Container settings
+  container:
+    maxWidth: "1280px"
+    padding: "1rem"
+    
+  # Grid settings
+  grid:
+    columns: 12
+    gap: "1.5rem"
+    
+  # Sidebar settings
+  sidebar:
+    enabled: true
+    width: "320px"
+    position: "right" # left, right
+    
+  # Header settings
+  header:
+    sticky: true
+    transparent: false
+    height: "4rem"
+    
+  # Footer settings  
+  footer:
+    enabled: true
+    columns: 4
+    showSitemap: true
+    showRSSFeed: true
+    
+  # Content layout
+  content:
+    maxWidth: "768px"
+    readingTime: true
+    tableOfContents: true
+    
+# Animation & Effects
+animations:
+  enabled: true
+  duration: "300ms"
+  easing: "ease-in-out"
+  
+  # Page transitions
+  pageTransitions: true
+  
+  # Hover effects
+  hoverEffects: true
+  
+  # Scroll animations
+  scrollAnimations: false
+  
+# Theme Modes
+theme:
+  # Default theme mode
+  defaultMode: "system" # light, dark, system
+  
+  # Allow theme switching
+  allowToggle: true
+  
+  # Storage key for theme preference
+  storageKey: "theme-preference"
+  
+  # System theme detection
+  respectSystemPreference: true
+
+# ================================
+# CONTENT MANAGEMENT SETTINGS
+# ================================
+
+# Post/Content Settings
+content:
+  # Excerpt settings
+  excerpt:
+    length: 160
+    showOnHomepage: true
+    showOnArchive: true
+    
+  # Featured images
+  featuredImage:
+    required: false
+    defaultImage: "/img/defaults/post-default.jpg"
+    sizes: ["400x300", "800x600", "1200x800"]
+    
+  # Reading time calculation
+  readingTime:
+    enabled: true
+    wordsPerMinute: 200
+    showMinutes: true
+    
+  # Content formats
+  formats:
+    allowMarkdown: true
+    allowHTML: false
+    allowShortcodes: true
+    
+  # Auto-generation
+  autoGenerate:
+    excerpt: true
+    toc: true
+    lastMod: true
+    
+# Pagination Configuration
+pagination:
+  # Homepage pagination
+  homepage:
+    postsPerPage: 6
+    showPagination: true
+    
+  # Archive pages
+  archive:
+    postsPerPage: 12
+    showPagination: true
+    
+  # Category/Tag pages  
+  taxonomy:
+    postsPerPage: 8
+    showPagination: true
+    
+  # Pagination style
+  style: "numeric" # numeric, simple, load-more
+  showFirstLast: true
+  showPrevNext: true
+  maxPages: 7
+  
+# Sidebar Configuration
+sidebar:
+  # Global sidebar settings
+  enabled: true
+  position: "right" # left, right, none
+  width: "300px"
+  
+  # Widgets configuration
+  widgets:
+    # Recent posts widget
+    recentPosts:
+      enabled: true
+      count: 5
+      showDate: true
+      showExcerpt: false
+      
+    # Popular posts widget  
+    popularPosts:
+      enabled: false
+      count: 5
+      
+    # Categories widget
+    categories:
+      enabled: true
+      showCount: true
+      limit: 10
+      
+    # Tags widget
+    tags:
+      enabled: true
+      showCount: true
+      limit: 20
+      style: "cloud" # list, cloud
+      
+    # Archive widget
+    archive:
+      enabled: true
+      format: "monthly" # monthly, yearly
+      
+    # Social media widget
+    social:
+      enabled: true
+      title: "Follow Me"
+      
+    # Newsletter widget
+    newsletter:
+      enabled: false
+      title: "Subscribe"
+      description: "Get updates on new posts"
+      
+# Comment System Configuration
+comments:
+  # Comment system provider
+  provider: "none" # disqus, giscus, utterances, none
+  
+  # Disqus configuration
+  disqus:
+    shortname: ""
+    
+  # Giscus configuration (GitHub Discussions)
+  giscus:
+    repo: ""
+    repoId: ""
+    category: ""
+    categoryId: ""
+    mapping: "pathname"
+    theme: "preferred_color_scheme"
+    
+  # Utterances configuration (GitHub Issues)
+  utterances:
+    repo: ""
+    issueTerm: "pathname"
+    theme: "github-light"
+    
+  # Comment moderation
+  moderation:
+    enabled: true
+    requireApproval: true
+    
+# Search Configuration
+search:
+  provider: "fuse" # fuse, algolia, none
+  
+  # Fuse.js configuration
+  fuse:
+    threshold: 0.3
+    location: 0
+    distance: 100
+    maxPatternLength: 32
+    minMatchCharLength: 2
+    keys: ["title", "content", "tags", "categories"]
+    
+  # Algolia configuration
+  algolia:
+    appId: ""
+    apiKey: ""
+    indexName: ""
+    
+# Archive Configuration  
+archive:
+  # Archive page settings
+  showYearlyArchive: true
+  showMonthlyArchive: true
+  showCategoryArchive: true
+  showTagArchive: true
+  
+  # Archive display
+  groupBy: "year" # year, month, category
+  sortOrder: "desc" # desc, asc
+  showCount: true
+
+# ================================
+# DEPLOYMENT & BUILD CONFIGURATION
+# ================================
+
+# Build Settings
+build:
+  # Build environment
+  environment: "production"
+  
+  # Hugo build settings
+  hugo:
+    version: "0.139.0"
+    extended: true
+    
+  # Asset processing
+  assets:
+    # CSS processing
+    css:
+      minify: true
+      autoprefixer: true
+      purgecss: false
+      
+    # JavaScript processing  
+    js:
+      minify: true
+      sourcemap: false
+      target: "es2018"
+      
+    # Image processing
+    images:
+      formats: ["webp", "jpg", "png"]
+      quality: 85
+      progressive: true
+      
+  # Build optimization
+  optimization:
+    removeUnusedCSS: true
+    minifyHTML: true
+    minifyCSS: true
+    minifyJS: true
+    
+# Deployment Configuration
+deployment:
+  # Deployment targets
+  targets:
+    # GitHub Pages
+    github:
+      enabled: false
+      branch: "gh-pages"
+      domain: ""
+      
+    # Netlify
+    netlify:
+      enabled: true
+      siteId: ""
+      buildCommand: "hugo --minify"
+      publishDir: "public"
+      
+    # Vercel
+    vercel:
+      enabled: false
+      projectId: ""
+      
+    # AWS S3
+    s3:
+      enabled: false
+      bucket: ""
+      region: "us-east-1"
+      
+  # Redirects and headers
+  redirects: []
+  headers:
+    - for: "/*"
+      values:
+        X-Frame-Options: "DENY"
+        X-XSS-Protection: "1; mode=block"
+        
+# ================================
+# PWA (Progressive Web App) SETTINGS
+# ================================
+
+# PWA Configuration
+pwa:
+  enabled: true
+  
+  # App manifest
+  manifest:
+    name: "Vipin Kumar Madhaan - Full-Stack Developer"
+    shortName: "Vipin Madhaan"
+    description: "Senior Software Engineer specializing in modern web technologies"
+    startUrl: "/"
+    display: "standalone"
+    orientation: "portrait"
+    themeColor: "#3b82f6"
+    backgroundColor: "#ffffff"
+    
+    # App icons
+    icons:
+      - src: "/img/icons/icon-72x72.png"
+        sizes: "72x72"
+        type: "image/png"
+      - src: "/img/icons/icon-96x96.png"
+        sizes: "96x96"
+        type: "image/png"
+      - src: "/img/icons/icon-128x128.png"
+        sizes: "128x128"
+        type: "image/png"
+      - src: "/img/icons/icon-144x144.png"
+        sizes: "144x144"
+        type: "image/png"
+      - src: "/img/icons/icon-152x152.png"
+        sizes: "152x152"
+        type: "image/png"
+      - src: "/img/icons/icon-192x192.png"
+        sizes: "192x192"
+        type: "image/png"
+      - src: "/img/icons/icon-384x384.png"
+        sizes: "384x384"
+        type: "image/png"
+      - src: "/img/icons/icon-512x512.png"
+        sizes: "512x512"
+        type: "image/png"
+        
+  # Service Worker
+  serviceWorker:
+    enabled: true
+    updateOnReload: false
+    skipWaiting: false
+    
+    # Caching strategies
+    caching:
+      # Cache first (for static assets)
+      static:
+        strategy: "CacheFirst"
+        maxAge: 86400 # 24 hours
+        
+      # Network first (for dynamic content)
+      dynamic:
+        strategy: "NetworkFirst"
+        maxAge: 3600 # 1 hour
+        
+      # Stale while revalidate (for API calls)
+      api:
+        strategy: "StaleWhileRevalidate"
+        maxAge: 1800 # 30 minutes
+        
+  # Push notifications
+  notifications:
+    enabled: false
+    vapidPublicKey: ""
+    
+  # Offline support
+  offline:
+    enabled: true
+    fallbackPage: "/offline/"
+    
+# ================================
+# CDN & PERFORMANCE CONFIGURATION
+# ================================
+
+# CDN Configuration
+cdn:
+  enabled: false
+  
+  # CDN providers
+  providers:
+    # CloudFlare
+    cloudflare:
+      enabled: false
+      zone: ""
+      
+    # AWS CloudFront  
+    cloudfront:
+      enabled: false
+      distributionId: ""
+      
+    # Generic CDN
+    generic:
+      enabled: false
+      baseUrl: ""
+      
+  # Asset optimization
+  assets:
+    images: true
+    css: true
+    js: true
+    fonts: true
+    
+# Performance Monitoring
+performance:
+  # Web Vitals tracking
+  webVitals:
+    enabled: false
+    
+  # Performance budget
+  budget:
+    # Size limits (in KB)
+    maxPageSize: 1000
+    maxImageSize: 500
+    maxCSSSize: 100
+    maxJSSize: 200
+    
+  # Lazy loading
+  lazyLoading:
+    images: true
+    videos: true
+    iframes: true
+
+# Main content sections
+mainSections:
+  - blog
+  - projects
+  - posts
+
+# Site Branding
+brand: "Vipin Kumar Madhaan"
+logo: false # Set to path if using logo, false to disable
+# logo: /images/logo.png
+favicon: /favicon.png
+
+# Theme and Appearance
+palette: blue # Color scheme: blue, green, purple, red, orange, teal
+color: auto # light, dark, or auto
+# customCSS: []
+# customJS: []
+
+# Layout Options
+fullWidth: false # Full width layout
+fixedHeader: true # Fixed navigation header
+# backgroundImage: ["/images/bg-light.png", "/images/bg-dark.png"]
+
+# Date and Time
+dateFormat: "January 2, 2006" # Hugo date format
+# timezone: "UTC"
+
+# Content Settings
+post:
+  # excerpt: auto # How to generate excerpts: auto, manual, or content
+  excerptMaxLength: 200 # Maximum excerpt length
+  featuredImage: true # Show featured images
+  readingTime: true # Display reading time
+  postDate: true # Show post dates
+  # numberifyHeadings: false # Auto-number headings
+  # tocStyleType: decimal # TOC style
+  # imageTitleAsCaption: true # Use image titles as captions
+  panel: true # Show post info panel
+  nav: true # Show post navigation
+  socialShare: true # Enable social sharing
+  # readMoreFromContent: false # Read more button behavior
+
+# Pagination
+archive:
+  paginate: 12 # Posts per archive page
+  dateFormat: "01-02" # Archive date format
+
+# Sidebar Configuration
+sidebar:
+  # fixed: true # Fixed sidebar
+  # collapsed: false # Start collapsed on mobile
+  taxonomiesToggle: true # Enable taxonomy toggle
+  postsToggle: true # Enable posts toggle
+
+# Widget Settings
+featuredPostCount: 4 # Number of featured posts in sidebar
+recentPostCount: 6 # Number of recent posts in sidebar
+relatedPostCount: 5 # Number of related posts
+categoryCount: 10 # Categories to show in sidebar
+tagCount: 15 # Tags to show in sidebar
+seriesCount: 10 # Series to show in sidebar
+pinnedPostCount: 3 # Number of pinned posts
+
+# Taxonomy Settings
+taxonomyPostCount: 20 # Posts per taxonomy page
+countTaxonomyPosts: true # Count taxonomy posts
+# sidebarTaxonomies: [categories, tags, series] # Sidebar taxonomy order
+
+# Search Settings
+search:
+  enabled: true
+  paginate: 10 # Search results per page
+  resultContentWordCount: 150 # Max words in search results
+  # Fuse.js search options
+  fuse:
+    minMatchCharLength: 2
+    threshold: 0.2
+    # ignoreLocation: true
+    # isCaseSensitive: false
+
+# Table of Contents
+toc:
+  enabled: true # Enable TOC globally
+  tocPosition: "content" # content or sidebar
+  tocWordCount: 400 # Minimum words to show TOC
+
+# Code Blocks
+codeBlock:
+  maxLines: 30 # Maximum lines to show
+  lineNos: true # Show line numbers by default
+  # copyButton: true # Show copy button
+
+# Social Sharing
+share:
+  enabled: true
+  postShareButtons: true # Sticky share buttons
+
+# Comments System
+comments:
+  enabled: false # Enable comments globally
+  # system: giscus # giscus, disqus, utterances, staticman
+
+# Performance and SEO
+seo:
+  # metaRobots: "index, follow" # Default robots meta tag
+  # canonicalURL: true # Add canonical URLs
+  # openGraph: true # Enable Open Graph
+  # twitterCard: true # Enable Twitter Card
+  jsonLD: true # Enable JSON-LD structured data
+
+# Analytics and Tracking
+analytics:
+  # googleAnalytics: "" # GA4 tracking ID
+  # googleTagManager: "" # GTM container ID
+  # plausible: "" # Plausible domain
+  # umami: "" # Umami tracking
+
+# External Services
+services:
+  # RSS feed settings
+  rss:
+    enabled: true
+    # limit: 20 # Number of items in RSS feed
+  
+  # Contact form
+  contact:
+    enabled: true
+    # endpoint: "" # Form submission endpoint
+    # netlifyForms: true # Use Netlify forms
+    # formspree: "" # Formspree form ID
+  
+# PWA Settings
+pwa:
+  enabled: false
+  # manifest:
+  #   name: "Vipin Kumar Madhaan"
+  #   shortName: "VKM"
+  #   description: "Full Stack Developer Portfolio"
+  #   themeColor: "#3B82F6"
+  #   backgroundColor: "#FFFFFF"
+
+# Performance Settings
+performance:
+  # minifyHTML: true # Minify HTML output
+  # minifyCSS: true # Minify CSS
+  # minifyJS: true # Minify JavaScript
+  # imageOptimization: true # Optimize images
+
+# Development Settings
+development:
+  # liveReload: true # Enable live reload
+  # showDrafts: false # Show draft content
+  # showFuture: false # Show future dated content
+  # showExpired: false # Show expired content
+
+# Footer Settings
+footer:
+  # poweredBy: false # Show "powered by Hugo"
+  copyright: "© {year} Vipin Kumar Madhaan. All rights reserved."
+  # customText: "" # Additional footer text
+
+# Action Panel (floating action buttons)
+actionsPanel:
+  enabled: true
+  # backToTop: true # Show back to top button
+  # darkModeToggle: true # Show dark mode toggle
+  # searchToggle: true # Show search toggle
+
+# Content Security
+security:
+  # enableInlineShortcodes: false
+  # CSP headers and security settings will be configured here
+
+# Reward/Donation Settings
+reward:
+  enabled: false
+  # paypal: /images/reward/paypal.png
+  # patreon: /images/reward/patreon.png
+  # buyMeACoffee: /images/reward/buymeacoffee.png
+
+# Services Offered
+services:
+  - id: 1
+    name: "Full-Stack Development"
+    description: "End-to-end web application development using modern technologies"
+    longDescription: "Complete web application development from concept to deployment. I specialize in Vue.js, Nuxt.js, Node.js, and modern frontend/backend technologies. Includes responsive design, API development, database design, and deployment."
+    price: "$100-150/hour"
+    duration: "2-12 weeks"
+    deliverables:
+      - "Responsive web application"
+      - "API endpoints and documentation"
+      - "Database schema and setup"
+      - "Deployment and hosting setup"
+      - "Testing and documentation"
+    technologies:
+      - "Vue.js/Nuxt.js"
+      - "Node.js/Express"
+      - "PostgreSQL/MongoDB"
+      - "Docker"
+      - "AWS/Vercel"
+
+  - id: 2
+    name: "Browser Extension Development"
+    description: "Cross-browser extensions with modern technologies and Manifest V3"
+    longDescription: "Development of browser extensions that work across Chrome, Firefox, Edge, and Safari. Using Vue 3, TypeScript, and latest Manifest V3 specifications. Includes features like popup UI, background scripts, content scripts, and web store publishing."
+    price: "$75-125/hour"
+    duration: "1-6 weeks"
+    deliverables:
+      - "Cross-browser compatible extension"
+      - "Manifest V3 compliance"
+      - "Store listing optimization"
+      - "Auto-update functionality"
+      - "Analytics integration"
+    technologies:
+      - "Vue 3"
+      - "TypeScript"
+      - "WebExtensions API"
+      - "Vite"
+      - "Chrome/Firefox APIs"
+
+  - id: 3
+    name: "Technical Consultation"
+    description: "Architecture review, code audits, and technical strategy"
+    longDescription: "Comprehensive technical consultation including code reviews, architecture analysis, performance optimization recommendations, and technology stack selection. Perfect for startups and teams looking to improve their technical foundation."
+    price: "$150-200/hour"
+    duration: "1-4 weeks"
+    deliverables:
+      - "Technical audit report"
+      - "Architecture recommendations"
+      - "Performance optimization plan"
+      - "Code review and feedback"
+      - "Technology roadmap"
+    technologies:
+      - "Any stack"
+      - "Performance analysis tools"
+      - "Security assessment"
+      - "Best practices review"
+
+  - id: 4
+    name: "DevOps & Deployment"
+    description: "CI/CD setup, containerization, and cloud deployment"
+    longDescription: "Complete DevOps solution including CI/CD pipeline setup, Docker containerization, cloud deployment configuration, monitoring setup, and automated testing integration. Focus on reliability, scalability, and developer experience."
+    price: "$125-175/hour"
+    duration: "1-8 weeks"
+    deliverables:
+      - "CI/CD pipeline setup"
+      - "Docker containerization"
+      - "Cloud deployment configuration"
+      - "Monitoring and logging setup"
+      - "Backup and disaster recovery"
+    technologies:
+      - "GitHub Actions"
+      - "Docker"
+      - "AWS/GCP/Azure"
+      - "Nginx"
+      - "Monitoring tools"
+
+# Professional Journey
+professionalJourney:
+  experiences:
+    - id: 1
+      title: "Senior Software Engineer"
+      company: "Freelance"
+      location: "Remote"
+      period: "2020 - Present"
+      current: true
+      description: "Leading full-stack development projects and providing technical consulting for various clients across different industries."
+      responsibilities:
+        - "Architecting and developing scalable web applications using Vue.js, Nuxt.js, and Node.js"
+        - "Implementing DevOps practices and CI/CD pipelines"
+        - "Mentoring development teams and conducting code reviews"
+        - "Optimizing application performance and scalability"
+      technologies:
+        - "Vue.js"
+        - "Nuxt.js"
+        - "Node.js"
+        - "TypeScript"
+        - "PostgreSQL"
+        - "AWS"
+        - "Docker"
+      achievements:
+        - "Successfully delivered 20+ projects with 100% client satisfaction"
+        - "Reduced application load times by 60% through optimization"
+        - "Mentored 15+ junior developers"
+
+  education:
+    - id: 1
+      degree: "Bachelor of Technology in Computer Science & Engineering"
+      institution: "Uttar Pradesh Technical University"
+      location: "Noida, India"
+      period: "2013"
+      description: "Comprehensive study of software engineering principles, programming languages, and system design."
+      achievements:
+        - "Graduated Cum Laude (CGPA: 3.6/4.0)"
+        - "Final Year Project: E-commerce Platform using PHP/MySQL"
+        - "President of Software Engineering Society"
+
+  certifications:
+    - id: 1
+      name: "AWS Certified Solutions Architect"
+      issuer: "Amazon Web Services"
+      date: "2023-01-01T00:00:00.000Z"
+      credentialId: "AWS-SAA-123456"
+      description: "Demonstrates expertise in designing distributed systems on AWS."
+
+  technologies:
+    languages:
+      - "Node.js"
+      - "TypeScript"
+      - "JavaScript"
+      - "PHP"
+      - "C#"
+      - "T-SQL"
+      - "Python"
+      - "Go"
+    frameworks:
+      - "Nuxt"
+      - "NestJS"
+      - "ExpressJS"
+      - "Laravel"
+      - "ASP.NET"
+      - "Fastify"
+    frontend:
+      - "Vue 3"
+      - "Nuxt"
+      - "React"
+      - "Next.js"
+      - "Tailwind CSS"
+      - "SCSS"
+      - "HTML"
+      - "Pug"
+      - "EJS"
+      - "Canvas"
+    testing:
+      - "Jest"
+      - "Vitest"
+      - "Playwright"
+      - "Selenium"
+      - "TDD"
+    databases:
+      - "PostgreSQL"
+      - "Supabase"
+      - "Firebase"
+      - "MongoDB"
+      - "Redis"
+      - "Memcached"
+      - "MySQL"
+      - "SQL Server"
+      - "SQLite"
+    devops:
+      - "Docker"
+      - "AWS"
+      - "Google Cloud"
+      - "Cloudflare"
+      - "GitHub Actions"
+      - "CircleCI"
+      - "Heroku"
+      - "Nginx"
+      - "Netlify"
+      - "Vercel"
+    automation:
+      - "Puppeteer"
+      - "Web Scraping"
+      - "Bash"
+      - "Git"
+      - "GitHub"
+      - "GitHub Actions"
+      - "VSCode"
+      - "Webstorm"
+    build:
+      - "Vite"
+      - "Webpack"
+      - "ESLint"
+      - "Prettier"
+      - "Storybook"
+      - "Prisma"
+    other:
+      - "Browser Extensions (MV2/MV3)"
+      - "REST APIs"
+      - "GraphQL"
+      - "Performance Optimization"
+      - "Accessibility"
+
+# Tech Stack (for homepage display)
+techStack:
+  categories:
+    - title: "Frontend Frameworks"
+      items:
+        - "Nuxt 3"
+        - "Vue 3 (Composition API)"
+        - "Nuxt UI"
+        - "Tailwind CSS 4"
+    - title: "Content & Data"
+      items:
+        - "Nuxt Content (Markdown/YAML/JSON)"
+        - "TypeScript (strict)"
+    - title: "Tooling & DevOps"
+      items:
+        - "Vite"
+        - "ESLint"
+        - "Prettier"
+        - "GitHub Actions"
+        - "Static Generation (SSG)"
+    - title: "Deployment & Hosting"
+      items:
+        - "GitHub Pages"
+        - "Nitro (SSR/Prerender)"
+    - title: "SEO & Analytics"
+      items:
+        - "Nuxt SEO"
+        - "Schema.org"
+        - "OpenGraph/Twitter Cards"
+        - "Nuxt Studio"
+
+# Client testimonials and reviews
+testimonials:
+  - name: "Guilherme R."
+    title: "Startup Founder"
+    company: "Tech Startup"
+    quote: "Vipin delivered our MVP 2 weeks ahead of schedule and 20% under budget. His expertise in Vue.js helped us achieve 40% faster load times than our previous solution. Highly recommended!"
+    avatar: "https://www.freelancer.com/ppic/246986674/logo/20882715/profile_logo_20882715.jpg"
+    project: "SaaS Platform MVP"
+    results:
+      - "Delivered 2 weeks early"
+      - "20% under budget"
+      - "40% performance improvement"
+      - "Zero post-launch bugs"
+    featured: true
+    rating: 5
+
+  - name: "Mark B."
+    title: "Product Manager"
+    company: "E-commerce Agency"
+    quote: "Perfect 5/5 across all metrics! Vipin transformed our legacy system into a modern, scalable solution. Revenue increased by 35% within 3 months of launch. Outstanding work!"
+    avatar: "https://www.freelancer.com/ppic/57102564/logo/3093471/profile_logo_3093471.jpg"
+    project: "E-commerce Platform Modernization"
+    results:
+      - "35% revenue increase"
+      - "50% faster page loads"
+      - "Zero downtime migration"
+      - "100% client satisfaction"
+    featured: true
+    rating: 5
+
+  - name: "Sarah L."
+    title: "CTO"
+    company: "FinTech Startup"
+    quote: "Exceptional technical skills and communication. Vipin built our trading platform with real-time features that handle thousands of concurrent users. Professional and reliable."
+    avatar: ""
+    project: "Real-time Trading Platform"
+    results:
+      - "5000+ concurrent users supported"
+      - "Sub-millisecond latency"
+      - "99.99% uptime achieved"
+      - "Security audit passed"
+    featured: false
+    rating: 5
+
+  - name: "Chris M."
+    title: "CTO"
+    company: "FinTech Startup"
+    quote: "Vipin exceeded expectations! Delivered a complex financial dashboard on time and budget. The solution handles 10,000+ concurrent users with 99.9% uptime. Already planning our next project together!"
+    avatar: "https://www.freelancer.com/ppic/205903495/logo/51131990/profile_logo_51131990.jpg"
+    project: "Real-time Financial Dashboard"
+    results:
+      - "10,000+ concurrent users"
+      - "99.9% uptime achieved"
+      - "On time & budget delivery"
+      - "30% faster than competitors"
+    featured: true
+    rating: 5
+
+  - name: "Yossi G."
+    title: "Client"
+    company: ""
+    quote: "The work Vipin did was very good, and he found solutions to unexpected problems."
+    avatar: ""
+    project: "Custom CRM Integration"
+    results:
+      - "Resolved unexpected API issues"
+      - "Integrated with legacy systems"
+      - "Delivered on time despite challenges"
+    featured: true
+    rating: 5
+
+  - name: "Chris H."
+    title: "Client"
+    company: ""
+    quote: "Vipin did a great job and delivered exactly what we were expecting. He followed our request very well and was patient to work through all of our requests."
+    avatar: ""
+    project: "E-commerce Website Redesign"
+    results:
+      - "Met all feature requests"
+      - "Smooth communication throughout"
+      - "Improved user experience"
+    featured: false
+    rating: 5
+
+  - name: "Courtenay D."
+    title: "Client"
+    company: ""
+    quote: "Good - I could not do this stuff - required someone of his skills!"
+    avatar: "https://www.freelancer.com/ppic/56912067/logo/2748700/profile_logo_2748700.jpg"
+    project: "WordPress Plugin Development"
+    results:
+      - "Delivered custom plugin as specified"
+      - "Provided clear documentation"
+      - "Enabled new business workflow"
+    featured: false
+    rating: 5
+
+  - name: "Wahidal A."
+    title: "Client"
+    company: ""
+    quote: "Vipin Madhaan is dedicated, and professional, and maintains a positive attitude. He consistently exceeds expectations and willingly accommodates modifications. I highly recommend him and look forward to future collaborations."
+    avatar: ""
+    project: "Mobile App Enhancement"
+    results:
+      - "Implemented requested modifications quickly"
+      - "Provided ongoing support"
+      - "Exceeded performance expectations"
+    featured: false
+    rating: 5
+
+  - name: "David M."
+    title: "Engineering Manager"
+    company: "Healthcare Tech"
+    quote: "Vipin's browser extension expertise helped us launch across all major browsers. Clean code, thorough documentation, and excellent project management throughout."
+    avatar: ""
+    project: "Healthcare Browser Extension"
+    results:
+      - "4.8/5 store rating"
+      - "50k+ active users"
+      - "Cross-browser compatibility"
+      - "HIPAA compliance achieved"
+    featured: false
+    rating: 5
+
+# Portfolio projects
+projects:
+  items:
+    - id: 1
+      title: "Vue Color Avatar"
+      description: "A Vue.js component library for generating beautiful, customizable SVG avatars. Used by thousands of developers worldwide."
+      longDescription: "Vue Color Avatar is a comprehensive Vue.js component library that allows developers to generate beautiful, customizable SVG avatars programmatically. The library supports various customization options including colors, shapes, accessories, and facial features, making it perfect for user profile pictures, placeholder images, and design systems."
+      image: "/img/projects/vue-color-avatar.png"
+      technologies:
+        - "Vue.js"
+        - "TypeScript"
+        - "SVG"
+        - "Vite"
+        - "Pinia"
+        - "Tailwind CSS"
+      category: "Open Source"
+      featured: true
+      status: "active"
+      startDate: "2022-01-15"
+      endDate: 9999-12-31
+      links:
+        github: "https://github.com/VipinMadhaan/vue-color-avatar"
+        demo: "https://vue-color-avatar.vercel.app/"
+        npm: "https://www.npmjs.com/package/vue-color-avatar"
+        documentation: "https://vue-color-avatar.vercel.app/docs"
+      stats:
+        stars: "1.2k"
+        downloads: "50k+"
+        forks: "180"
+        contributors: "12"
+      features:
+        - "50+ customizable avatar options"
+        - "TypeScript support"
+        - "Tree-shakable components"
+        - "SSR compatible"
+        - "Lightweight (< 20kb)"
+      challenges:
+        - "Creating scalable SVG generation system"
+        - "Implementing efficient randomization algorithms"
+        - "Ensuring cross-browser compatibility"
+      outcomes:
+        - "1.2k+ GitHub stars"
+        - "50k+ monthly NPM downloads"
+        - "Used by 500+ projects worldwide"
+
+    - id: 2
+      title: "Browser Extension Template"
+      description: "A modern template for building cross-browser extensions using Vue 3, TypeScript, and Manifest V3."
+      longDescription: "A comprehensive starter template for building modern browser extensions that work across Chrome, Firefox, Edge, and Safari. Built with Vue 3, TypeScript, and the latest Manifest V3 specifications, this template provides a solid foundation for extension development with hot reloading, automated building, and cross-browser compatibility."
+      image: "/img/projects/browser-extension.png"
+      technologies:
+        - "Vue 3"
+        - "TypeScript"
+        - "WebExtensions API"
+        - "Vite"
+        - "Manifest V3"
+        - "SCSS"
+      category: "Development Tools"
+      featured: true
+      status: "active"
+      startDate: "2021-08-10"
+      endDate: 9999-12-31
+      links:
+        github: "https://github.com/VipinMadhaan/vue-browser-extension-template"
+        demo: "https://chrome.google.com/webstore/detail/example"
+        documentation: "https://github.com/VipinMadhaan/vue-browser-extension-template#readme"
+      stats:
+        stars: "800"
+        users: "10k+"
+        forks: "120"
+        downloads: "25k+"
+      features:
+        - "Cross-browser compatibility"
+        - "Hot reload development"
+        - "TypeScript support"
+        - "Automated build process"
+        - "Manifest V3 ready"
+      challenges:
+        - "Cross-browser API differences"
+        - "Manifest V3 migration complexities"
+        - "Build optimization for extensions"
+      outcomes:
+        - "800+ GitHub stars"
+        - "10k+ active users"
+        - "Featured in Chrome Web Store"
+
+    - id: 3
+      title: "E-commerce Platform"
+      description: "Full-stack e-commerce solution with advanced features like real-time inventory, payment processing, and analytics."
+      longDescription: "A comprehensive e-commerce platform built for scalability and performance. Features include real-time inventory management, multiple payment gateway integration, advanced analytics dashboard, customer management system, and mobile-responsive design. Built with modern technologies to handle high traffic and transaction volumes."
+      image: "/img/projects/ecommerce.png"
+      technologies:
+        - "Nuxt.js"
+        - "Node.js"
+        - "PostgreSQL"
+        - "Stripe"
+        - "Redis"
+        - "Docker"
+      category: "Web Application"
+      featured: true
+      status: "completed"
+      startDate: "2023-03-01"
+      endDate: "2023-10-15"
+      links:
+        demo: "https://example-ecommerce.com"
+      stats:
+        revenue: "$100k+"
+        orders: "5k+"
+        users: "15k+"
+        uptime: "99.9%"
+      features:
+        - "Multi-vendor marketplace"
+        - "Real-time inventory tracking"
+        - "Advanced analytics dashboard"
+        - "Mobile-responsive design"
+        - "Payment gateway integration"
+        - "Order management system"
+      challenges:
+        - "Handling high-volume transactions"
+        - "Real-time inventory synchronization"
+        - "Payment security implementation"
+      outcomes:
+        - "$100k+ in processed transactions"
+        - "5k+ successful orders"
+        - "15k+ registered users"
+        - "99.9% uptime achieved"
+
+    - id: 4
+      title: "Task Management SaaS"
+      description: "Cloud-based project management tool with team collaboration, time tracking, and reporting features."
+      longDescription: "A comprehensive SaaS solution for project and task management designed for teams of all sizes. Features real-time collaboration, advanced time tracking, custom reporting, integration with popular tools, and role-based access control. Built with scalability and user experience as primary focuses."
+      image: "/img/projects/task-management.png"
+      technologies:
+        - "React"
+        - "Express.js"
+        - "MongoDB"
+        - "Socket.io"
+        - "JWT"
+        - "AWS"
+      category: "SaaS"
+      featured: false
+      status: "active"
+      startDate: "2022-06-01"
+      endDate: 9999-12-31
+      links:
+        demo: "https://example-tasks.com"
+      stats:
+        users: "2k+"
+        teams: "500+"
+        projects: "10k+"
+        retention: "85%"
+      features:
+        - "Real-time collaboration"
+        - "Time tracking & reporting"
+        - "Custom workflows"
+        - "Team management"
+        - "Third-party integrations"
+        - "Mobile applications"
+      challenges:
+        - "Real-time synchronization across users"
+        - "Scalable notification system"
+        - "Complex permission management"
+      outcomes:
+        - "2k+ active users"
+        - "500+ teams using the platform"
+        - "85% user retention rate"
+
+    - id: 5
+      title: "Developer Portfolio"
+      description: "Modern, responsive portfolio website built with Nuxt 3, featuring glass morphism design and smooth animations."
+      longDescription: "A cutting-edge portfolio website showcasing modern web development techniques. Features glass morphism design, smooth animations, dark/light mode, blog integration, contact forms, and optimized performance. Built with Nuxt 3 and deployed with modern DevOps practices."
+      image: "/img/projects/portfolio.png"
+      technologies:
+        - "Nuxt 3"
+        - "Tailwind CSS"
+        - "TypeScript"
+        - "Nuxt Content"
+        - "Nuxt UI"
+        - "Vercel"
+      category: "Portfolio"
+      featured: false
+      status: "active"
+      startDate: "2023-11-01"
+      endDate: "9999-12-31"
+      links:
+        github: "https://github.com/VipinMadhaan/devpy"
+        demo: "https://devpy.de"
+      stats:
+        lighthouse: "100"
+        visitors: "5k+"
+        bounce_rate: "25%"
+        load_time: "0.8s"
+      features:
+        - "Glass morphism design"
+        - "Dark/light mode toggle"
+        - "Blog integration"
+        - "Contact form"
+        - "SEO optimized"
+        - "Performance focused"
+      challenges:
+        - "Achieving perfect Lighthouse scores"
+        - "Cross-browser glass morphism compatibility"
+        - "Optimizing animations for performance"
+      outcomes:
+        - "100/100 Lighthouse score"
+        - "5k+ monthly visitors"
+        - "25% bounce rate"
+        - "0.8s average load time"
+
+    - id: 6
+      title: "API Documentation Tool"
+      description: "Interactive API documentation generator with live testing capabilities and beautiful UI."
+      longDescription: "A developer-focused tool for generating beautiful, interactive API documentation. Features live testing capabilities, code examples in multiple languages, authentication testing, and collaborative features. Designed to make API documentation both beautiful and functional."
+      image: "/img/projects/api-docs.png"
+      technologies:
+        - "Vue.js"
+        - "Express.js"
+        - "OpenAPI"
+        - "Prism.js"
+        - "MongoDB"
+        - "Docker"
+      category: "Development Tools"
+      featured: false
+      status: "completed"
+      startDate: "2022-01-10"
+      endDate: "2022-05-20"
+      links:
+        github: "https://github.com/VipinMadhaan/api-docs-generator"
+        demo: "https://api-docs-example.com"
+      stats:
+        stars: "450"
+        downloads: "15k+"
+        users: "3k+"
+        apis_documented: "1k+"
+      features:
+        - "Interactive API testing"
+        - "Multiple language examples"
+        - "Authentication support"
+        - "Collaborative editing"
+        - "Custom branding"
+        - "Export capabilities"
+      challenges:
+        - "Supporting multiple API specifications"
+        - "Real-time collaboration implementation"
+        - "Code generation for multiple languages"
+      outcomes:
+        - "450+ GitHub stars"
+        - "15k+ downloads"
+        - "3k+ active users"
+        - "1k+ APIs documented"
+
+    - id: 7
+      title: "Real-time Chat Application"
+      description: "Scalable chat application with video calling, file sharing, and team channels."
+      longDescription: "Enterprise-grade chat application supporting real-time messaging, video calls, file sharing, and team collaboration. Built with modern technologies to support thousands of concurrent users with features like message encryption, custom emojis, and integration capabilities."
+      image: "/img/projects/chat-app.png"
+      technologies:
+        - "Vue.js"
+        - "Socket.io"
+        - "Node.js"
+        - "Redis"
+        - "WebRTC"
+        - "PostgreSQL"
+      category: "Web Application"
+      featured: false
+      status: "completed"
+      startDate: "2021-09-01"
+      endDate: "2022-02-28"
+      links:
+        demo: "https://example-chat.com"
+      stats:
+        concurrent_users: "5k+"
+        messages_sent: "1M+"
+        uptime: "99.8%"
+        response_time: "50ms"
+      features:
+        - "Real-time messaging"
+        - "Video/audio calls"
+        - "File sharing"
+        - "Team channels"
+        - "Message encryption"
+        - "Mobile support"
+      challenges:
+        - "Scaling WebSocket connections"
+        - "Implementing end-to-end encryption"
+        - "Managing video call quality"
+      outcomes:
+        - "5k+ concurrent users supported"
+        - "1M+ messages processed"
+        - "99.8% uptime achieved"
+        - "50ms average response time"
+
+  categories:
+    - name: "All"
+      count: 7
+    - name: "Open Source"
+      count: 1
+    - name: "Development Tools"
+      count: 2
+    - name: "Web Application"
+      count: 2
+    - name: "SaaS"
+      count: 1
+    - name: "Portfolio"
+      count: 1
+
+# Frequently Asked Questions
+faqs:
+  list:
+    - label: "What services do you offer?"
+      content: "I offer a range of services including Full-Stack Development (Vue.js, React, Node.js), Technical Consulting, Project Leadership, Code Review & Mentoring, Browser Extension Development, and API Development & Integration. We can discuss your specific needs to tailor a service package."
+    - label: "What is your typical development process and how are clients involved?"
+      content: "My process involves: Discovery (understanding your requirements and business goals), Planning (detailed project scope, timeline, and deliverables, including cost estimates), Development (agile sprints with regular client demos and feedback sessions), and Delivery (thorough testing, deployment, and comprehensive handover with documentation). Client involvement is crucial at each stage to ensure alignment and satisfaction."
+    - label: "What are your pricing models and payment terms?"
+      content: "Pricing varies by project complexity and engagement model. I offer hourly rates for smaller tasks or ongoing support, and fixed-price quotes for well-defined projects. For larger projects, we can discuss milestone-based payments. A typical payment schedule involves an upfront deposit (e.g., 30-50%), milestone payments, and a final payment upon project completion and acceptance. Detailed terms will be outlined in the project proposal."
+    - label: "Which technologies do you specialize in for Full-Stack Development?"
+      content: "I specialize in modern JavaScript frameworks and technologies including Vue.js (with Nuxt.js), React (with Next.js), Node.js, TypeScript, PostgreSQL, and MongoDB. I'm also adaptable to other technologies based on project requirements."
+    - label: "Can you help with an existing project or only new ones? What about project rescue?"
+      content: "I can assist with both new projects from scratch and existing projects that need new features, refactoring, or performance improvements. I also offer project rescue services for projects that are struggling, helping to get them back on track by identifying issues and implementing solutions."
+    - label: "How do I get started on a project with you, and what's the initial consultation like?"
+      content: "The best way to start is by contacting me with a brief overview of your project. We'll then schedule a free initial consultation (typically 30-60 minutes) to discuss your requirements, goals, timeline, and budget in more detail. This helps us determine if we're a good fit and allows me to prepare a tailored proposal."
+    - label: "Do you offer ongoing support and maintenance, and what are the terms?"
+      content: "Yes, I offer ongoing support and maintenance retainers or ad-hoc support charged at an hourly rate. Terms for retainers, including response times and scope of work, are customized based on your needs and agreed upon in a separate Service Level Agreement (SLA)."
+    - label: "What kind of technical consulting do you provide, and how can it benefit my project's timeline and budget?"
+      content: "My technical consulting includes technology stack selection, architectural design reviews, code audits, performance optimization, and scalability planning. Effective consulting can prevent costly mistakes, reduce development time by choosing the right tools and approaches, and ensure your project is built on a solid, future-proof foundation, ultimately saving time and money."
+    - label: "How are project timelines estimated, and what happens if there are delays?"
+      content: "Timelines are estimated based on the project scope, complexity, and required features. I provide a detailed breakdown of tasks and their estimated duration in the project plan. While I strive to meet all deadlines, unforeseen issues or scope changes can cause delays. In such cases, I maintain transparent communication, discuss the impact, and work with you to adjust the plan and mitigate further delays."
+    - label: "What are the terms regarding intellectual property (IP) ownership for the developed software?"
+      content: "Typically, upon full payment, the client owns the intellectual property rights to the custom code developed specifically for their project. Any pre-existing tools, libraries, or frameworks used remain the property of their respective owners. This will be clearly stated in our contract."
+    - label: "How do you handle changes in project scope or requirements (scope creep)?"
+      content: "Changes in scope are managed through a formal change request process. We'll discuss the requested changes, assess their impact on the timeline and budget, and provide a revised estimate. Approved changes will be documented and integrated into the project plan. This ensures transparency and avoids unexpected costs or delays."
+
+# Case Studies
+caseStudies:
+  - id: 1
+    title: "E-commerce Platform Transformation"
+    client: "TechMart Solutions"
+    industry: "E-commerce"
+    challenge: "Legacy system causing 60% cart abandonment rate"
+    solution: "Modern Vue.js SPA with optimized checkout flow"
+    results:
+      - metric: "Cart Abandonment"
+        before: "60%"
+        after: "25%"
+        improvement: "58% reduction"
+      - metric: "Page Load Time"
+        before: "4.2s"
+        after: "1.1s"
+        improvement: "74% faster"
+      - metric: "Monthly Revenue"
+        before: "$45K"
+        after: "$78K"
+        improvement: "73% increase"
+      - metric: "Mobile Conversion"
+        before: "1.2%"
+        after: "3.8%"
+        improvement: "217% increase"
+    technologies: ["Vue.js", "Nuxt.js", "Node.js", "MongoDB", "Stripe"]
+    timeline: "8 weeks"
+    image: "/img/case-study-1.jpg"
+    featured: true
+  - id: 2
+    title: "SaaS Dashboard Redesign"
+    client: "DataFlow Analytics"
+    industry: "SaaS"
+    challenge: "Complex data visualization causing user confusion"
+    solution: "Intuitive dashboard with real-time analytics"
+    results:
+      - metric: "User Engagement"
+        before: "32%"
+        after: "78%"
+        improvement: "144% increase"
+      - metric: "Support Tickets"
+        before: "150/month"
+        after: "45/month"
+        improvement: "70% reduction"
+      - metric: "User Retention"
+        before: "65%"
+        after: "89%"
+        improvement: "37% increase"
+      - metric: "Feature Adoption"
+        before: "23%"
+        after: "67%"
+        improvement: "191% increase"
+    technologies: ["React", "D3.js", "Node.js", "PostgreSQL", "Redis"]
+    timeline: "12 weeks"
+    image: "/img/case-study-2.jpg"
+    featured: true
+
+# Additional Authors (for multi-author support)
+authors:
+  vipin-kumar-madhaan:
+    context: "https://schema.org/author"
+    id: "https://vipinmadhaan.github.io/devpy"
+    type: "Person"
+    alternateName: "Vipin"
+    gender: "Male"
+    image: "https://vipinmadhaan.github.io/devpy/vipin.webp"
+    jobTitle: "Senior Software Engineer | Full-Stack Developer | DevOps Enthusiast"
+    name: "Vipin Kumar Madhaan"
+    nationality: "India"
+    bio: "Senior Software Engineer specializing in modern web technologies. Crafting scalable web applications and browser extensions for startups and founders."
+    avatar: "/vipin.webp"
+    sameAs:
+      - "https://x.com/VipinMadhaan"
+      - "https://github.com/VipinMadhaan"
+      - "https://linkedin.com/in/VipinMadhaan"
+    url: "https://vipinmadhaan.github.io/devpy"
+    social:
+      github: "https://github.com/VipinMadhaan"
+      linkedin: "https://www.linkedin.com/in/VipinMadhaan"
+      twitter: "https://x.com/VipinMadhaan"
+      email: "Vipin.Madhaan@gmail.com"

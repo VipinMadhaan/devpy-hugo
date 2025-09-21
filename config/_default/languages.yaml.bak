@@ -1,0 +1,22 @@
+# Multi-Language Configuration
+languages:
+  en:
+    languageName: "English"
+    languageCode: "en-US"
+    weight: 1
+    title: "Vipin Kumar Madhaan - Full-Stack Developer"
+    description: "Senior Software Engineer specializing in modern web technologies"
+      
+  de:
+    languageName: "Deutsch"
+    languageCode: "de-DE"
+    weight: 2
+    title: "Vipin Kumar Madhaan - Full-Stack Entwickler"
+    description: "Senior Software-Ingenieur spezialisiert auf moderne Webtechnologien"
+      
+  es:
+    languageName: "Español"
+    languageCode: "es-ES"
+    weight: 3
+    title: "Vipin Kumar Madhaan - Desarrollador Full-Stack"
+    description: "Ingeniero de Software Senior especializado en tecnologías web modernas"

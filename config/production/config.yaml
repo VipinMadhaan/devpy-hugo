@@ -1,0 +1,37 @@
+# Production Configuration
+# Overrides settings in _default/config.yaml for production environment
+
+# Production domain and URL settings
+baseURL: "https://your-production-domain.com"
+
+# Build settings for production
+minify:
+  minifyOutput: true
+  tdewolff:
+    html:
+      keepComments: false
+      keepDefaultAttrVals: false
+      keepDocumentTags: true
+      keepEndTags: true
+      keepQuotes: false
+      keepWhitespace: false
+
+# Production environment flag
+params:
+  environment: "production"
+  
+# Performance optimizations
+imaging:
+  quality: 80
+  resampleFilter: "Lanczos"
+  
+# Cache settings
+caches:
+  getjson:
+    maxAge: "30m"
+  getcsv:
+    maxAge: "30m"
+  images:
+    maxAge: "1h"
+  assets:
+    maxAge: "1h"

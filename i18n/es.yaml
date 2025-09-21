@@ -1,0 +1,133 @@
+# Spanish translations
+
+# Navigation
+- id: "home"
+  translation: "Inicio"
+- id: "about"
+  translation: "Acerca de"
+- id: "projects"
+  translation: "Proyectos"
+- id: "blog"
+  translation: "Blog"
+- id: "contact"
+  translation: "Contacto"
+
+# Common UI elements
+- id: "readMore"
+  translation: "Leer más"
+- id: "readingTime"
+  translation: "{{ .Count }} min de lectura"
+- id: "publishedOn"
+  translation: "Publicado el"
+- id: "updatedOn"
+  translation: "Actualizado el"
+- id: "author"
+  translation: "Autor"
+- id: "category"
+  translation: "Categoría"
+- id: "tags"
+  translation: "Etiquetas"
+
+# Pagination
+- id: "previous"
+  translation: "Anterior"
+- id: "next"
+  translation: "Siguiente"
+- id: "page"
+  translation: "Página"
+- id: "of"
+  translation: "de"
+
+# Search
+- id: "search"
+  translation: "Buscar"
+- id: "searchPlaceholder"
+  translation: "Buscar publicaciones..."
+- id: "noResults"
+  translation: "No se encontraron resultados"
+- id: "searchResults"
+  translation: "Resultados de búsqueda"
+
+# Comments
+- id: "comments"
+  translation: "Comentarios"
+- id: "leaveComment"
+  translation: "Dejar un comentario"
+- id: "noComments"
+  translation: "Aún no hay comentarios"
+
+# Contact form
+- id: "name"
+  translation: "Nombre"
+- id: "email"
+  translation: "Correo electrónico"
+- id: "subject"
+  translation: "Asunto"
+- id: "message"
+  translation: "Mensaje"
+- id: "send"
+  translation: "Enviar"
+- id: "required"
+  translation: "Requerido"
+
+# Social sharing
+- id: "shareOn"
+  translation: "Compartir en"
+- id: "copyLink"
+  translation: "Copiar enlace"
+- id: "linkCopied"
+  translation: "¡Enlace copiado!"
+
+# Footer
+- id: "allRightsReserved"
+  translation: "Todos los derechos reservados"
+- id: "builtWith"
+  translation: "Construido con"
+- id: "poweredBy"
+  translation: "Powered by"
+
+# Error pages
+- id: "pageNotFound"
+  translation: "Página no encontrada"
+- id: "pageNotFoundDescription"
+  translation: "La página que buscas no existe."
+- id: "backToHome"
+  translation: "Volver al inicio"
+
+# Newsletter
+- id: "subscribe"
+  translation: "Suscribirse"
+- id: "subscribeDescription"
+  translation: "Recibe las últimas publicaciones directamente en tu bandeja de entrada"
+- id: "subscribeButton"
+  translation: "Suscribirse"
+- id: "subscribeSuccess"
+  translation: "¡Suscripción exitosa!"
+
+# Portfolio/Projects
+- id: "liveDemo"
+  translation: "Demo en vivo"
+- id: "sourceCode"
+  translation: "Código fuente"
+- id: "technologies"
+  translation: "Tecnologías"
+- id: "features"
+  translation: "Características"
+- id: "allProjects"
+  translation: "Todos los proyectos"
+
+# Services
+- id: "services"
+  translation: "Servicios"
+- id: "getInTouch"
+  translation: "Ponte en contacto"
+- id: "learnMore"
+  translation: "Aprender más"
+
+# Theme
+- id: "toggleTheme"
+  translation: "Cambiar tema"
+- id: "lightMode"
+  translation: "Modo claro"
+- id: "darkMode"
+  translation: "Modo oscuro"

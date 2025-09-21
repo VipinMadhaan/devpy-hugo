@@ -9,9 +9,9 @@
     {{ partial "header.html" . }}
 
     <main class="flex-1">
-        {{ $profile := .Site.Data.profile }}
-        {{ $services := .Site.Data.services }}
-        {{ $faqs := .Site.Data.faqs }}
+        {{ $profile := .Site.Author }}
+        {{ $services := .Site.Params.services }}
+        {{ $faqs := .Site.Params.faqs }}
 
         <!-- Hero Section -->
         <section class="relative py-16 lg:py-24 bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-gray-900 dark:to-gray-800">
@@ -300,21 +300,25 @@
                             <div class="mb-6">
                                 <h4 class="font-semibold text-gray-900 dark:text-white mb-2">Key Deliverables:</h4>
                                 <ul class="text-sm text-gray-600 dark:text-gray-400 space-y-1">
-                                    {{ range first 3 .deliverables }}
-                                    <li class="flex items-center">
-                                        <svg class="w-4 h-4 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
-                                        </svg>
-                                        {{ . }}
-                                    </li>
+                                    {{ if .deliverables }}
+                                        {{ range first 3 .deliverables }}
+                                        <li class="flex items-center">
+                                            <svg class="w-4 h-4 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                            {{ . }}
+                                        </li>
+                                        {{ end }}
                                     {{ end }}
                                 </ul>
                             </div>
                             <div class="flex flex-wrap gap-2">
-                                {{ range first 3 .technologies }}
-                                <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-2 py-1 rounded text-xs font-medium">
-                                    {{ . }}
-                                </span>
+                                {{ if .technologies }}
+                                    {{ range first 3 .technologies }}
+                                    <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 px-2 py-1 rounded text-xs font-medium">
+                                        {{ . }}
+                                    </span>
+                                    {{ end }}
                                 {{ end }}
                             </div>
                         </div>

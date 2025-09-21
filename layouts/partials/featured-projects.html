@@ -1,6 +1,6 @@
-{{ $projects := .Site.Data.projects }}
+{{ $projects := .Site.Params.projects }}
 {{ $featuredProjects := slice }}
-{{ range $projects.projects }}
+{{ range $projects.items }}
     {{ if .featured }}
         {{ $featuredProjects = $featuredProjects | append . }}
     {{ end }}

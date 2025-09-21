@@ -1,0 +1,36 @@
+# Development Configuration
+# For local development with optimal developer experience
+
+# Local development URL
+baseURL: "http://localhost:1313"
+
+# Development environment settings
+params:
+  environment: "development"
+
+# Disable minification for faster builds
+minify:
+  minifyOutput: false
+
+# Development build settings
+build:
+  writeStats: true
+  
+# Fast development caching
+caches:
+  getjson:
+    maxAge: "1m"
+  getcsv:
+    maxAge: "1m"
+  images:
+    maxAge: "1m"
+  assets:
+    maxAge: "1m"
+
+# Development server settings
+server:
+  headers:
+    - for: "/**"
+      values:
+        X-Frame-Options: "DENY"
+        X-XSS-Protection: "1; mode=block"

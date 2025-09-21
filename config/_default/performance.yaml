@@ -1,0 +1,119 @@
+# Performance Configuration
+
+# Image processing and optimization
+imaging:
+  # Image quality (0-100, higher = better quality but larger files)
+  quality: 85
+  
+  # Resampling filter for image resizing
+  resampleFilter: "Lanczos"
+  
+  # Default image formats and processing
+  formats: ["webp", "jpg"]
+  
+  # Image processing settings
+  processing:
+    webp:
+      quality: 85
+      lossless: false
+    jpeg:
+      quality: 85
+    png:
+      compressionLevel: 6
+
+# Asset bundling and processing  
+assets:
+  # CSS processing
+  css:
+    minify: true
+    purge: true
+    
+  # JavaScript processing  
+  js:
+    minify: true
+    bundle: true
+    
+  # Font optimization
+  fonts:
+    preload: true
+    display: "swap"
+
+# Caching configuration
+caches:
+  # JSON API calls
+  getjson:
+    maxAge: "1h"
+    dir: ":cacheDir/:project"
+    
+  # CSV data
+  getcsv:
+    maxAge: "1h" 
+    dir: ":cacheDir/:project"
+    
+  # Processed images
+  images:
+    maxAge: "24h"
+    dir: ":cacheDir/images"
+    
+  # Asset bundles (CSS, JS)
+  assets:
+    maxAge: "12h"
+    dir: ":cacheDir/assets"
+    
+  # Template modules
+  modules:
+    maxAge: "1h"
+    dir: ":cacheDir/modules"
+
+# Build performance
+build:
+  # Enable build cache
+  useResourceCacheWhen: "fallback"
+  
+  # Write build statistics
+  writeStats: false
+  
+  # Asset publishing
+  publishResources: true
+
+# Minification settings
+minify:
+  minifyOutput: false # Set to true in production
+  disableHTML: false
+  disableCSS: false
+  disableJS: false
+  disableJSON: false
+  disableSVG: false
+  disableXML: false
+  
+  # Detailed minification settings
+  tdewolff:
+    html:
+      keepComments: false
+      keepDefaultAttrVals: false
+      keepDocumentTags: true
+      keepEndTags: true
+      keepQuotes: false
+      keepWhitespace: false
+    css:
+      keepCSS2: true
+      precision: 0
+    js:
+      keepVarNames: false
+      precision: 0
+    json:
+      keepNumbers: false
+      precision: 0
+    svg:
+      keepComments: false
+      precision: 0
+    xml:
+      keepWhitespace: false
+
+# Timeout settings for external resources
+timeout: "30s"
+frontmatter:
+  date: ["date", "publishDate", "lastmod"]
+  lastmod: [":git", "lastmod", "date", "publishDate"]
+  publishDate: ["publishDate", "date"]
+  expiryDate: ["expiryDate"]

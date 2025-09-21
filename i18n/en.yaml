@@ -1,0 +1,133 @@
+# English translations
+
+# Navigation
+- id: "home"
+  translation: "Home"
+- id: "about"
+  translation: "About"
+- id: "projects"
+  translation: "Projects"
+- id: "blog"
+  translation: "Blog"
+- id: "contact"
+  translation: "Contact"
+
+# Common UI elements
+- id: "readMore"
+  translation: "Read More"
+- id: "readingTime"
+  translation: "{{ .Count }} min read"
+- id: "publishedOn"
+  translation: "Published on"
+- id: "updatedOn"
+  translation: "Updated on"
+- id: "author"
+  translation: "Author"
+- id: "category"
+  translation: "Category"
+- id: "tags"
+  translation: "Tags"
+
+# Pagination
+- id: "previous"
+  translation: "Previous"
+- id: "next"
+  translation: "Next"
+- id: "page"
+  translation: "Page"
+- id: "of"
+  translation: "of"
+
+# Search
+- id: "search"
+  translation: "Search"
+- id: "searchPlaceholder"
+  translation: "Search posts..."
+- id: "noResults"
+  translation: "No results found"
+- id: "searchResults"
+  translation: "Search Results"
+
+# Comments
+- id: "comments"
+  translation: "Comments"
+- id: "leaveComment"
+  translation: "Leave a Comment"
+- id: "noComments"
+  translation: "No comments yet"
+
+# Contact form
+- id: "name"
+  translation: "Name"
+- id: "email"
+  translation: "Email"
+- id: "subject"
+  translation: "Subject"
+- id: "message"
+  translation: "Message"
+- id: "send"
+  translation: "Send"
+- id: "required"
+  translation: "Required"
+
+# Social sharing
+- id: "shareOn"
+  translation: "Share on"
+- id: "copyLink"
+  translation: "Copy Link"
+- id: "linkCopied"
+  translation: "Link copied!"
+
+# Footer
+- id: "allRightsReserved"
+  translation: "All rights reserved"
+- id: "builtWith"
+  translation: "Built with"
+- id: "poweredBy"
+  translation: "Powered by"
+
+# Error pages
+- id: "pageNotFound"
+  translation: "Page Not Found"
+- id: "pageNotFoundDescription"
+  translation: "The page you are looking for doesn't exist."
+- id: "backToHome"
+  translation: "Back to Home"
+
+# Newsletter
+- id: "subscribe"
+  translation: "Subscribe"
+- id: "subscribeDescription"
+  translation: "Get the latest posts delivered right to your inbox"
+- id: "subscribeButton"
+  translation: "Subscribe"
+- id: "subscribeSuccess"
+  translation: "Successfully subscribed!"
+
+# Portfolio/Projects
+- id: "liveDemo"
+  translation: "Live Demo"
+- id: "sourceCode"
+  translation: "Source Code"
+- id: "technologies"
+  translation: "Technologies"
+- id: "features"
+  translation: "Features"
+- id: "allProjects"
+  translation: "All Projects"
+
+# Services
+- id: "services"
+  translation: "Services"
+- id: "getInTouch"
+  translation: "Get In Touch"
+- id: "learnMore"
+  translation: "Learn More"
+
+# Theme
+- id: "toggleTheme"
+  translation: "Toggle Theme"
+- id: "lightMode"
+  translation: "Light Mode"
+- id: "darkMode"
+  translation: "Dark Mode"
